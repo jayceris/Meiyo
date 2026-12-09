@@ -16,7 +16,7 @@
 <div class="nav-shell"><header class="nav"><a class="brand" href="/" aria-label="Meiyo home"><i aria-hidden="true"></i><span>Meiyo</span></a>
 <nav class="links" aria-label="Main"><span class="pill" aria-hidden="true"></span><a href="/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 5"/></svg>Community</a><a href="/bot/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13v1M15 13v1"/></svg>Bot</a><a href="/commands/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2.5" y="4" width="19" height="16" rx="3"/></svg>Commands</a></nav>
 <a class="nav-join" href="https://discord.gg/meiyo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Join</a></header></div>
-<main class="wrap doc"><h1>Privacy Policy</h1><p class="lead">What Meiyo stores, why it is needed, and how data is handled.</p><div class="meta">Effective date: November 5, 2026. Last updated: November 5, 2026</div>
+<main class="wrap doc"><h1>Privacy Policy</h1><p class="lead">What Meiyo stores, why it is needed, and how data is handled.</p><div class="meta">Effective date: November 5, 2026. Last updated: December 10, 2026</div>
 <article>
 <h2>1. About this policy</h2>
 <p>This policy explains how the Meiyo Discord bot handles information when it operates in a Discord server. Meiyo is an independent community bot and is not operated by Discord.</p>
@@ -27,16 +27,23 @@
 <li>Member join and leave timestamps.</li>
 <li>Account creation age or account-age information at the time of joining, used for configurable new-account notices.</li>
 <li>Invite totals and related leaderboard statistics.</li>
-<li>Server configuration, such as welcome, leave, and invite-log channel IDs, configured role IDs, and custom welcome or leave text.</li></ul>
+<li>Server configuration, such as welcome, leave, and invite-log channel IDs, configured role IDs, and custom welcome or leave text.</li>
+<li>Levels and XP earned through activity, and the rank cards and leaderboards built from them.</li>
+<li>Birthdays, when a member chooses to set one. Only the month and day are stored, never the year.</li>
+<li>Warnings, moderation actions and role-hierarchy snapshots that moderators record.</li>
+<li>Log records for the events a server turns on, such as deleted and edited messages (including earlier versions and copies of deleted attachments), joins, voice sessions, role and channel changes, and command use. A searchable log index keeps up to 3,000 recent entries per server.</li>
+<li>Deleted messages, edited messages and removed reactions held for the snipe commands. These are kept for 24 hours.</li>
+<li>For members who use the AI features: what they ask Meiyo to remember, recent conversation turns, and short notes Meiyo keeps about the server and its members to answer better.</li>
+<li>Reminders, polls, custom commands, automations and other settings that members and moderators create.</li></ul>
 <h2>3. Information the bot does not intentionally collect</h2>
-<p>Meiyo's invite and welcome features do not require reading or storing members' private messages or general message content. Do not send passwords, payment details, or other sensitive information to the bot.</p>
+<p>Meiyo does not read direct messages sent between other people. Because it has moderation, logging and AI features, it can read messages in the servers where it is added, including message content that a server's log settings capture. Do not send passwords, payment details, or other sensitive information to the bot or in channels it can see.</p>
 <h2>4. How information is used</h2>
-<p>Stored information is used only to operate the bot's community features, including invite attribution, invite statistics and leaderboards, welcome and leave messages, account-age notices, and configured automatic role assignment.</p>
+<p>Stored information is used only to operate the bot's features, including invite attribution and leaderboards, welcome and leave messages, account-age notices, automatic roles, levels, birthdays, moderation and anti-nuke protection, server logs, and the AI features.</p><p>When a member uses an AI, web search, image or similar feature, the text or images they send for that request, and the context needed to answer it, are passed to a third-party service that processes the request. Meiyo does not send this to advertisers.</p>
 <h2>5. Storage and sharing</h2>
 <p>The current Meiyo setup stores its bot data in a local JSON database on the device running the bot (the <code>data/guild-data.json</code> file by default). The bot operator is responsible for the security, backups, and access to that device. The operator does not intentionally sell the bot's stored tracking data or share it with advertisers or unrelated third parties.</p>
 <p>Meiyo communicates with Discord to provide its features. Discord processes information under its own <a href="https://discord.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
 <h2>6. Retention and deletion</h2>
-<p>When a member leaves, the bot removes that member's current member-specific record. Historical join records and aggregate invite statistics may remain in the local database for bot functionality and historical reporting. Server administrators can remove stored bot data by deleting the bot's local database, but doing so resets the stored tracking and configuration data.</p>
+<p>When a member leaves, the bot removes that member's current member-specific record. Historical join records and aggregate invite statistics may remain in the local database for bot functionality and historical reporting. Snipe entries expire after 24 hours, and the log index and saved attachment copies are capped in size, with the oldest entries removed first. Members can ask for their AI memory, level or birthday records to be removed. Server administrators can remove stored bot data by deleting the bot's local database, but doing so resets the stored tracking and configuration data.</p>
 <p>To ask about a record or request deletion, contact the Meiyo server administration team. The operator may need enough information to identify the relevant Discord account and server. Some aggregate or historical records may not identify a current member directly.</p>
 <h2>7. Security</h2>
 <p>The bot operator takes reasonable steps to limit access to the local database and bot credentials. No storage or internet transmission method is completely secure. Keep the bot token private and restrict access to the device and files that host the bot.</p>
