@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0a0d">
+<meta name="description" content="Every Meiyo bot command with its options, usage and who can use it. 83 commands.">
+<title>Commands | Meiyo bot</title>
+<link rel="canonical" href="https://meiyo.site/commands/">
+<meta property="og:title" content="Commands | Meiyo bot"><meta property="og:description" content="Every Meiyo bot command with its options, usage and who can use it. 83 commands."><meta property="og:image" content="https://meiyo.site/assets/meiyo-avatar.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="/assets/meiyo-avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body><div class="progress" aria-hidden="true"></div>
+<div class="nav-shell"><header class="nav"><a class="brand" href="/" aria-label="Meiyo home"><i aria-hidden="true"></i><span>Meiyo</span></a>
+<nav class="links" aria-label="Main"><span class="pill" aria-hidden="true"></span><a href="/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 5"/></svg>Community</a><a href="/bot/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13v1M15 13v1"/></svg>Bot</a><a href="/commands/" aria-current="page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2.5" y="4" width="19" height="16" rx="3"/></svg>Commands</a></nav>
+<a class="nav-join" href="https://discord.gg/meiyo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Join</a></header></div>
+<main>
+<div class="wrap cmd-hero"><h1>commands</h1><p><b>81 slash commands</b> and 2 right-click message menus, listed straight from the bot. Search by name, option or what you want to do.</p></div>
+<section style="padding-top:20px"><div class="wrap" data-dir data-noun="command">
+  <div class="tools"><label class="search"><span class="sr">Search</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search commands, for example warn, welcome or /rank" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></label><div class="tabs" role="group" aria-label="Filter by category"><button class="tab" type="button" data-cat="all" aria-pressed="true">All<small>83</small></button><button class="tab" type="button" data-cat="moderation" aria-pressed="false">Moderation<small>10</small></button><button class="tab" type="button" data-cat="logs" aria-pressed="false">Logs<small>5</small></button><button class="tab" type="button" data-cat="community" aria-pressed="false">Community<small>24</small></button><button class="tab" type="button" data-cat="voice" aria-pressed="false">Voice<small>3</small></button><button class="tab" type="button" data-cat="ai" aria-pressed="false">AI<small>7</small></button><button class="tab" type="button" data-cat="media" aria-pressed="false">Media<small>5</small></button><button class="tab" type="button" data-cat="fun" aria-pressed="false">Fun<small>7</small></button><button class="tab" type="button" data-cat="utility" aria-pressed="false">Utility<small>12</small></button><button class="tab" type="button" data-cat="setup" aria-pressed="false">Setup<small>10</small></button><span class="ink" aria-hidden="true"></span></div><div class="seg" role="group" aria-label="Who can use it"><button type="button" data-tier="all" aria-pressed="true">Everyone and staff</button><button type="button" data-tier="member" aria-pressed="false">Everyone</button><button type="button" data-tier="moderator" aria-pressed="false">Moderators</button><button type="button" data-tier="admin" aria-pressed="false">Admins</button></div></div>
+  <p class="count" id="shown" aria-live="polite"><b>83</b> commands</p>
+  <div class="cmds-grid">
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="8ball ask the magic 8-ball a question fun everyone question " id="8ball">
+<div class="row1"><h3><i>/</i>8ball</h3><button class="copy" type="button" data-copy="/8ball" aria-label="Copy /8ball"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Ask the magic 8-ball a question</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="What do you want to know? (text, required)">question</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/8ball &lt;question&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="action-stats see how often you've used playful actions on someone fun everyone user " id="action-stats">
+<div class="row1"><h3><i>/</i>action-stats</h3><button class="copy" type="button" data-copy="/action-stats" aria-label="Copy /action-stats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>See how often you've used playful actions on someone</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Member to check your interaction count with (member, required)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/action-stats &lt;user&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="afk set an afk status until you return info &amp; utility everyone reason " id="afk">
+<div class="row1"><h3><i>/</i>afk</h3><button class="copy" type="button" data-copy="/afk" aria-label="Copy /afk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set an AFK status until you return</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Why you're away (text, optional)">reason</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/afk [reason]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="announce post an announcement to a channel announcements &amp; rules admin channel  message  ping_everyone " id="announce">
+<div class="row1"><h3><i>/</i>announce</h3><button class="copy" type="button" data-copy="/announce" aria-label="Copy /announce"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Post an announcement to a channel</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Where to post the announcement (channel, required)">channel</span><span class="req" title="Announcement text (text, required)">message</span><span class="req" title="Ping @everyone? Choose true or false (yes or no, required)">ping_everyone</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/announce &lt;channel&gt; &lt;message&gt; &lt;ping_everyone&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="admin" data-k="antinuke open the anti-nuke control panel (owner and meiyo's creator can change settings) anti-nuke admin " id="antinuke">
+<div class="row1"><h3><i>/</i>antinuke</h3><button class="copy" type="button" data-copy="/antinuke" aria-label="Copy /antinuke"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Open the anti-nuke control panel (owner and Meiyo's creator can change settings)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/antinuke</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="archive hide a command or a whole group of commands (admin) help and archive admin target " id="archive">
+<div class="row1"><h3><i>/</i>archive</h3><button class="copy" type="button" data-copy="/archive" aria-label="Copy /archive"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Hide a command or a whole group of commands (admin)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Start typing to search groups and commands (leave empty to see what can be archived) (text, optional)">target</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/archive [target]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="admin" data-k="automation trigger and action automations (admins, server owner and meiyo's creator) automations admin add trigger action match match_mode in_channel message_id text to_channel role reaction cooldown list  info id toggle id remove id" id="automation">
+<div class="row1"><h3><i>/</i>automation</h3><button class="copy" type="button" data-copy="/automation" aria-label="Copy /automation"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Trigger and action automations (admins, server owner and Meiyo's creator)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>5 subcommands</summary><ul><li><code>add</code>Create an automation: when something happens, do something</li><li><code>list</code>List this server's automations</li><li><code>info</code>Show one automation</li><li><code>toggle</code>Pause or resume an automation</li><li><code>remove</code>Delete an automation</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/automation &lt;add|list|info|toggle|remove&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="avatar display a member's avatar info &amp; utility everyone user " id="avatar">
+<div class="row1"><h3><i>/</i>avatar</h3><button class="copy" type="button" data-copy="/avatar" aria-label="Copy /avatar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Display a member's avatar</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Member whose avatar to display (member, optional)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/avatar [user]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="birthday set, view or remove birthdays birthdays everyone set month day remove  view user channel channel timezone disable " id="birthday">
+<div class="row1"><h3><i>/</i>birthday</h3><button class="copy" type="button" data-copy="/birthday" aria-label="Copy /birthday"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set, view or remove birthdays</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#c99ba8">Some options admin only</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>5 subcommands</summary><ul><li><code>set</code>Set your birthday (month and day only, no year)</li><li><code>remove</code>Remove your birthday</li><li><code>view</code>See your birthday or another member's</li><li><code>channel</code>Admins: choose where birthdays are announced</li><li><code>disable</code>Admins: stop birthday announcements</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/birthday &lt;set|remove|view|channel|disable&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="botinfo show meiyo uptime and runtime information info &amp; utility everyone " id="botinfo">
+<div class="row1"><h3><i>/</i>botinfo</h3><button class="copy" type="button" data-copy="/botinfo" aria-label="Copy /botinfo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show Meiyo uptime and runtime information</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/botinfo</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="bumpstatus check the last disboard bump and next reminder bump reminders everyone " id="bumpstatus">
+<div class="row1"><h3><i>/</i>bumpstatus</h3><button class="copy" type="button" data-copy="/bumpstatus" aria-label="Copy /bumpstatus"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Check the last DISBOARD bump and next reminder</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/bumpstatus</code></div>
+</article>
+<article class="cmd spot rv" data-cat="media" data-tier="member" data-k="caption add a caption above an uploaded image, gif, or video media tools everyone media  text  style " id="caption">
+<div class="row1"><h3><i>/</i>caption</h3><button class="copy" type="button" data-copy="/caption" aria-label="Copy /caption"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Add a caption above an uploaded image, GIF, or video</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#b9a3e8">Media</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Image, GIF, or video to caption (file, required)">media</span><span class="req" title="Caption text (up to 300 characters) (text, required)">text</span><span class="opt" title="Caption background and text colors (text, optional)">style</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/caption &lt;media&gt; &lt;text&gt; [style]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="media" data-tier="member" data-k="caption2 add a caption below an uploaded image, gif, or video media tools everyone media  text  style " id="caption2">
+<div class="row1"><h3><i>/</i>caption2</h3><button class="copy" type="button" data-copy="/caption2" aria-label="Copy /caption2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Add a caption below an uploaded image, GIF, or video</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#b9a3e8">Media</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Image, GIF, or video to caption (file, required)">media</span><span class="req" title="Caption text (up to 300 characters) (text, required)">text</span><span class="opt" title="Caption background and text colors (text, optional)">style</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/caption2 &lt;media&gt; &lt;text&gt; [style]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="cat get a cute cat picture and a little comment fun everyone " id="cat">
+<div class="row1"><h3><i>/</i>cat</h3><button class="copy" type="button" data-copy="/cat" aria-label="Copy /cat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Get a cute cat picture and a little comment</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/cat</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="choose randomly choose from 2 to 24 options fun everyone option1  option2  option3  option4  option5  option6  option7  option8  option9  option10  option11  option12  option13  option14  option15  option16  option17  option18  option19  option20  option21  option22  option23  option24 " id="choose">
+<div class="row1"><h3><i>/</i>choose</h3><button class="copy" type="button" data-copy="/choose" aria-label="Copy /choose"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Randomly choose from 2 to 24 options</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Choice 1 (text, required)">option1</span><span class="req" title="Choice 2 (text, required)">option2</span><span class="opt" title="Choice 3 (text, optional)">option3</span><span class="opt" title="Choice 4 (text, optional)">option4</span><span class="opt" title="Choice 5 (text, optional)">option5</span><span class="opt" title="Choice 6 (text, optional)">option6</span><span class="opt" title="Choice 7 (text, optional)">option7</span><span class="opt" title="Choice 8 (text, optional)">option8</span><span class="opt" title="Choice 9 (text, optional)">option9</span><span class="opt" title="Choice 10 (text, optional)">option10</span><span class="opt">+14</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/choose &lt;option1&gt; &lt;option2&gt; [option3] [option4] [option5] [option6] …</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="coinflip flip a coin fun everyone " id="coinflip">
+<div class="row1"><h3><i>/</i>coinflip</h3><button class="copy" type="button" data-copy="/coinflip" aria-label="Copy /coinflip"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Flip a coin</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/coinflip</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="color set up member color roles roles admin setup channel" id="color">
+<div class="row1"><h3><i>/</i>color</h3><button class="copy" type="button" data-copy="/color" aria-label="Copy /color"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set up member color roles</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>1 subcommand</summary><ul><li><code>setup</code>Create color roles and post the color selector</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/color &lt;setup&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="create-faq-channel post the community faq in any channel, or create an faq channel server setup admin channel " id="create-faq-channel">
+<div class="row1"><h3><i>/</i>create-faq-channel</h3><button class="copy" type="button" data-copy="/create-faq-channel" aria-label="Copy /create-faq-channel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Post the community FAQ in any channel, or create an FAQ channel</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Where to post the FAQ (leave empty to use or create the FAQ channel) (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/create-faq-channel [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="moderator" data-k="create-role create a role with a permission preset and colour roles moderator name  type  color  color-role " id="create-role">
+<div class="row1"><h3><i>/</i>create-role</h3><button class="copy" type="button" data-copy="/create-role" aria-label="Copy /create-role"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Create a role with a permission preset and colour</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Roles</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Name for the new role (text, required)">name</span><span class="req" title="Permission preset (text, required)">type</span><span class="opt" title="Custom hex colour (optional) (text, optional)">color</span><span class="opt" title="Search configured Meiyo color roles (text, optional)">color-role</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/create-role &lt;name&gt; &lt;type&gt; [color] [color-role]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="admin" data-k="customcommand create and manage custom text commands reminders, polls &amp; custom commands admin create name response title description color image image_upload edit name response title description color image image_upload delete name list  show name toggle name enabled access name role1 role2 role3 everyone cooldown name seconds run name target" id="customcommand">
+<div class="row1"><h3><i>/</i>customcommand</h3><button class="copy" type="button" data-copy="/customcommand" aria-label="Copy /customcommand"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Create and manage custom text commands</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>9 subcommands</summary><ul><li><code>create</code>Create a custom command</li><li><code>edit</code>Replace a custom command's response</li><li><code>delete</code>Delete a custom command</li><li><code>list</code>List this server's custom commands</li><li><code>show</code>Show how a custom command is set up</li><li><code>toggle</code>Enable or disable a custom command</li><li><code>access</code>Limit a custom command to certain roles</li><li><code>cooldown</code>Set the per-user cooldown for a custom command</li><li><code>run</code>Run a custom command</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/customcommand &lt;create|edit|delete|list|show|…&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="member" data-k="daily-summary ai recap of this channel's last 24 hours ai tools everyone " id="daily-summary">
+<div class="row1"><h3><i>/</i>daily-summary</h3><button class="copy" type="button" data-copy="/daily-summary" aria-label="Copy /daily-summary"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>AI recap of this channel's last 24 hours</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/daily-summary</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="moderator" data-k="delete-role delete a server role after confirmation roles moderator role " id="delete-role">
+<div class="row1"><h3><i>/</i>delete-role</h3><button class="copy" type="button" data-copy="/delete-role" aria-label="Copy /delete-role"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Delete a server role after confirmation</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Roles</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Server role to permanently delete (role, required)">role</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/delete-role &lt;role&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="logs" data-tier="member" data-k="esnipe show a recently edited message (before and after) in a channel snipe everyone number  channel " id="esnipe">
+<div class="row1"><h3><i>/</i>esnipe</h3><button class="copy" type="button" data-copy="/esnipe" aria-label="Copy /esnipe"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show a recently edited message (before and after) in a channel</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#9db7f0">Logs</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="1 = newest, 2 = the one before it, and so on (default 1) (whole number, optional)">number</span><span class="opt" title="Channel to check (defaults to this channel) (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/esnipe [number] [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="faction set up meiyo's faction selection and progression xp, ranks &amp; factions admin setup channel status  sync " id="faction">
+<div class="row1"><h3><i>/</i>faction</h3><button class="copy" type="button" data-copy="/faction" aria-label="Copy /faction"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set up Meiyo's faction selection and progression</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>3 subcommands</summary><ul><li><code>setup</code>Create faction roles and post the faction selector</li><li><code>status</code>View your faction, XP and current rank</li><li><code>sync</code>Give every faction member the rank role their level earns</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/faction &lt;setup|status|sync&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="fuck send someone a silly, playful owo-style interaction fun everyone user " id="fuck">
+<div class="row1"><h3><i>/</i>fuck</h3><button class="copy" type="button" data-copy="/fuck" aria-label="Copy /fuck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Send someone a silly, playful Owo-style interaction</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Who is the target? (member, required)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/fuck &lt;user&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="games set up self-assignable game roles game roles everyone setup channel clear  remove role" id="games">
+<div class="row1"><h3><i>/</i>games</h3><button class="copy" type="button" data-copy="/games" aria-label="Copy /games"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set up self-assignable game roles</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#c99ba8">Some options admin only</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>3 subcommands</summary><ul><li><code>setup</code>Create game roles and post the game selector</li><li><code>clear</code>Remove all your game-interest roles</li><li><code>remove</code>Remove one of your game-interest roles</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/games &lt;setup|clear|remove&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="media" data-tier="member" data-k="gif convert replied-to discord media into a gif media tools everyone message_link  media " id="gif">
+<div class="row1"><h3><i>/</i>gif</h3><button class="copy" type="button" data-copy="/gif" aria-label="Copy /gif"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Convert replied-to Discord media into a GIF</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#b9a3e8">Media</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Link to a message containing media (optional) (text, optional)">message_link</span><span class="opt" title="Upload an image or video to convert (optional) (file, optional)">media</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/gif [message_link] [media]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="member" data-k="help show meiyo's commands and setup guide help and archive everyone " id="help">
+<div class="row1"><h3><i>/</i>help</h3><button class="copy" type="button" data-copy="/help" aria-label="Copy /help"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show Meiyo's commands and setup guide</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/help</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="member" data-k="imagine generate an image with ai ai tools everyone prompt  ratio  style " id="imagine">
+<div class="row1"><h3><i>/</i>imagine</h3><button class="copy" type="button" data-copy="/imagine" aria-label="Copy /imagine"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Generate an image with AI</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="What to draw (text, required)">prompt</span><span class="opt" title="Shape of the image (default: square) (text, optional)">ratio</span><span class="opt" title="Art style (default: automatic) (text, optional)">style</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/imagine &lt;prompt&gt; [ratio] [style]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="integrations configure meiyo external webhook integrations server setup admin set-channel type channel status  test type" id="integrations">
+<div class="row1"><h3><i>/</i>integrations</h3><button class="copy" type="button" data-copy="/integrations" aria-label="Copy /integrations"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Configure Meiyo external webhook integrations</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>3 subcommands</summary><ul><li><code>set-channel</code>Choose where an integration posts</li><li><code>status</code>Show integration configuration</li><li><code>test</code>Send a test event to an integration feed</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/integrations &lt;set-channel|status|test&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="invites see invite statistics invites everyone user " id="invites">
+<div class="row1"><h3><i>/</i>invites</h3><button class="copy" type="button" data-copy="/invites" aria-label="Copy /invites"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>See invite statistics</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Member to check (member, optional)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/invites [user]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="fun" data-tier="member" data-k="kiss send someone a playful virtual kiss fun everyone user " id="kiss">
+<div class="row1"><h3><i>/</i>kiss</h3><button class="copy" type="button" data-copy="/kiss" aria-label="Copy /kiss"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Send someone a playful virtual kiss</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f2a7b8">Fun</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Who gets the kiss? (member, required)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/kiss &lt;user&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="leaderboard view the xp or invite leaderboard xp, ranks &amp; factions everyone type " id="leaderboard">
+<div class="row1"><h3><i>/</i>leaderboard</h3><button class="copy" type="button" data-copy="/leaderboard" aria-label="Copy /leaderboard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>View the XP or invite leaderboard</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Which leaderboard to view (text, optional)">type</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/leaderboard [type]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="leave edit the goodbye message, title and image in one window welcome &amp; leave admin channel " id="leave">
+<div class="row1"><h3><i>/</i>leave</h3><button class="copy" type="button" data-copy="/leave" aria-label="Copy /leave"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Edit the goodbye message, title and image in one window</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Also change where departures are announced (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/leave [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="lock prevent @everyone from sending messages in this channel moderation moderator " id="lock">
+<div class="row1"><h3><i>/</i>lock</h3><button class="copy" type="button" data-copy="/lock" aria-label="Copy /lock"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Prevent @everyone from sending messages in this channel</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Channels</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/lock</code></div>
+</article>
+<article class="cmd spot rv" data-cat="logs" data-tier="admin" data-k="logs choose what gets logged, where it goes, what is ignored, and search the log server logs admin status  toggle type enabled channel type channel ignore-add channel role user ignore-remove channel role user search user keyword type channel page" id="logs">
+<div class="row1"><h3><i>/</i>logs</h3><button class="copy" type="button" data-copy="/logs" aria-label="Copy /logs"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Choose what gets logged, where it goes, what is ignored, and search the log</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#9db7f0">Logs</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>6 subcommands</summary><ul><li><code>status</code>Show every log type, its channel and the ignore lists</li><li><code>toggle</code>Turn one log type on or off</li><li><code>channel</code>Send one log type to its own channel (leave the channel empty to use the main log channel)</li><li><code>ignore-add</code>Stop logging a channel, category, role or member (pick one)</li><li><code>ignore-remove</code>Log a channel, category, role or member again (pick one)</li><li><code>search</code>Search deleted and edited messages that I logged</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/logs &lt;status|toggle|channel|ignore-add|ignore-remove|…&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="media" data-tier="member" data-k="make it a gif  media tools everyone " id="ctx-make-it-a-gif">
+<div class="row1"><h3>Make it a GIF</h3><button class="copy" type="button" data-copy="Make it a GIF" aria-label="Copy Make it a GIF"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p></p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#b9a3e8">Message menu</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">Right-click a message, then Apps, then Make it a GIF</code></div>
+</article>
+<article class="cmd spot rv" data-cat="media" data-tier="member" data-k="make it a quote  media tools everyone " id="ctx-make-it-a-quote">
+<div class="row1"><h3>Make it a Quote</h3><button class="copy" type="button" data-copy="Make it a Quote" aria-label="Copy Make it a Quote"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p></p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#b9a3e8">Message menu</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">Right-click a message, then Apps, then Make it a Quote</code></div>
+</article>
+<article class="cmd spot rv" data-cat="voice" data-tier="member" data-k="max set how many people can join your custom voice channel custom voice channels everyone number " id="max">
+<div class="row1"><h3><i>/</i>max</h3><button class="copy" type="button" data-copy="/max" aria-label="Copy /max"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set how many people can join your custom voice channel</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f0c99d">Voice</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="0 to 99 (0 means no limit) (whole number, required)">number</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/max &lt;number&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="meiyo-post send a pink-accented message with optional embedded media as meiyo announcements &amp; rules admin channel  message  media  title  display_style " id="meiyo-post">
+<div class="row1"><h3><i>/</i>meiyo-post</h3><button class="copy" type="button" data-copy="/meiyo-post" aria-label="Copy /meiyo-post"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Send a pink-accented message with optional embedded media as Meiyo</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Where Meiyo should post (channel, required)">channel</span><span class="opt" title="Optional text shown alongside media; leave blank for no text (text, optional)">message</span><span class="opt" title="Media attachment; images can use either display style (file, optional)">media</span><span class="opt" title="Optional embed title (text, optional)">title</span><span class="opt" title="How image media should be displayed (text, optional)">display_style</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/meiyo-post &lt;channel&gt; [message] [media] [title] [display_style]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="membergraph set up and manage the live member growth graph member graph &amp; analytics admin setup  style theme timezone zone status  off " id="membergraph">
+<div class="row1"><h3><i>/</i>membergraph</h3><button class="copy" type="button" data-copy="/membergraph" aria-label="Copy /membergraph"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set up and manage the live member growth graph</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>5 subcommands</summary><ul><li><code>setup</code>Create or update the live graph in this channel</li><li><code>style</code>Change how the live graph looks</li><li><code>timezone</code>Change the time zone the graph shows its times in</li><li><code>status</code>Show the live graph configuration</li><li><code>off</code>Disable live graph updates</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/membergraph &lt;setup|style|timezone|status|off&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="mod moderation card for a member: warn, timeout, kick, ban, nickname, warnings moderation moderator user " id="mod">
+<div class="row1"><h3><i>/</i>mod</h3><button class="copy" type="button" data-copy="/mod" aria-label="Copy /mod"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Moderation card for a member: warn, timeout, kick, ban, nickname, warnings</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Moderate Members</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Who to moderate (member, required)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/mod &lt;user&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="nick change or clear a member's nickname moderation moderator user  nickname " id="nick">
+<div class="row1"><h3><i>/</i>nick</h3><button class="copy" type="button" data-copy="/nick" aria-label="Copy /nick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Change or clear a member's nickname</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Nicknames</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Whose nickname to change (member, required)">user</span><span class="req" title="New nickname, or 'clear' to remove it (text, required)">nickname</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/nick &lt;user&gt; &lt;nickname&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="organize-roles preview and safely organize server roles below meiyo's current role roles admin " id="organize-roles">
+<div class="row1"><h3><i>/</i>organize-roles</h3><button class="copy" type="button" data-copy="/organize-roles" aria-label="Copy /organize-roles"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Preview and safely organize server roles below Meiyo's current role</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/organize-roles</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="creator" data-k="perm jay only: give chosen members perks like teaching meiyo global rules ai tools creator only grant user perk revoke user perk list  perks " id="perm">
+<div class="row1"><h3><i>/</i>perm</h3><button class="copy" type="button" data-copy="/perm" aria-label="Copy /perm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Jay only: give chosen members perks like teaching Meiyo global rules</p>
+<div class="badges"><span class="badge t-creator">Creator only</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>4 subcommands</summary><ul><li><code>grant</code>Give a member a perk</li><li><code>revoke</code>Take a perk (or all perks) away from a member</li><li><code>list</code>Show who has perks</li><li><code>perks</code>Show which perks exist</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/perm &lt;grant|revoke|list|perks&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="ping check meiyo's latency info &amp; utility everyone " id="ping">
+<div class="row1"><h3><i>/</i>ping</h3><button class="copy" type="button" data-copy="/ping" aria-label="Copy /ping"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Check Meiyo's latency</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/ping</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="poll create a timed interactive poll reminders, polls &amp; custom commands everyone question  option1  option2  duration  option3  option4  custom_hours  mode  anonymous  change_votes  option5  option6  option7  option8  option9  option10 " id="poll">
+<div class="row1"><h3><i>/</i>poll</h3><button class="copy" type="button" data-copy="/poll" aria-label="Copy /poll"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Create a timed interactive poll</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Poll question (text, required)">question</span><span class="req" title="First option (text, required)">option1</span><span class="req" title="Second option (text, required)">option2</span><span class="req" title="How long voting stays open (text, required)">duration</span><span class="opt" title="Optional third option (text, optional)">option3</span><span class="opt" title="Optional fourth option (text, optional)">option4</span><span class="opt" title="Duration in hours (1 to 720), only for Custom (whole number, optional)">custom_hours</span><span class="opt" title="How people vote (default: single choice) (text, optional)">mode</span><span class="opt" title="Hide who voted for what (default: yes) (yes or no, optional)">anonymous</span><span class="opt" title="Let people change their vote (default: yes) (yes or no, optional)">change_votes</span><span class="opt">+6</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/poll &lt;question&gt; &lt;option1&gt; &lt;option2&gt; &lt;duration&gt; [option3] [option4] …</code></div>
+</article>
+<article class="cmd spot rv" data-cat="voice" data-tier="member" data-k="private lock your custom voice channel so nobody new can join custom voice channels everyone " id="private">
+<div class="row1"><h3><i>/</i>private</h3><button class="copy" type="button" data-copy="/private" aria-label="Copy /private"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Lock your custom voice channel so nobody new can join</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f0c99d">Voice</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/private</code></div>
+</article>
+<article class="cmd spot rv" data-cat="voice" data-tier="member" data-k="public open your custom voice channel so anyone can join custom voice channels everyone " id="public">
+<div class="row1"><h3><i>/</i>public</h3><button class="copy" type="button" data-copy="/public" aria-label="Copy /public"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Open your custom voice channel so anyone can join</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#f0c99d">Voice</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/public</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="purge delete recent messages moderation moderator amount " id="purge">
+<div class="row1"><h3><i>/</i>purge</h3><button class="copy" type="button" data-copy="/purge" aria-label="Copy /purge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Delete recent messages</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Messages</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Number of messages, 1 to 100 (whole number, required)">amount</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/purge &lt;amount&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="purge-user delete one member's recent messages in this channel moderation moderator user  amount " id="purge-user">
+<div class="row1"><h3><i>/</i>purge-user</h3><button class="copy" type="button" data-copy="/purge-user" aria-label="Copy /purge-user"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Delete one member's recent messages in this channel</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Messages</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Member whose messages to delete (member, required)">user</span><span class="opt" title="How many of their messages, 1 to 100 (default 100) (whole number, optional)">amount</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/purge-user &lt;user&gt; [amount]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="rank view your xp, level and progress xp, ranks &amp; factions everyone member " id="rank">
+<div class="row1"><h3><i>/</i>rank</h3><button class="copy" type="button" data-copy="/rank" aria-label="Copy /rank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>View your XP, level and progress</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Member to check (member, optional)">member</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/rank [member]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="reactionrole create and manage reaction-role panels roles admin create channel title description role1 role2 role3 role4 role5 banner color delete message_id" id="reactionrole">
+<div class="row1"><h3><i>/</i>reactionrole</h3><button class="copy" type="button" data-copy="/reactionrole" aria-label="Copy /reactionrole"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Create and manage reaction-role panels</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>2 subcommands</summary><ul><li><code>create</code>Post a custom role panel</li><li><code>delete</code>Delete a panel created by Meiyo</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/reactionrole &lt;create|delete&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="remind set and manage reminders reminders, polls &amp; custom commands everyone add when message channel role list all edit id when message delete id timezone zone" id="remind">
+<div class="row1"><h3><i>/</i>remind</h3><button class="copy" type="button" data-copy="/remind" aria-label="Copy /remind"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set and manage reminders</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>5 subcommands</summary><ul><li><code>add</code>Create a reminder</li><li><code>list</code>List your reminders</li><li><code>edit</code>Change a reminder's time or text</li><li><code>delete</code>Delete a reminder</li><li><code>timezone</code>Show or set your time zone for reminders</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/remind &lt;add|list|edit|delete|timezone&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="moderator" data-k="role assign an existing role to a member roles moderator member  role " id="role">
+<div class="row1"><h3><i>/</i>role</h3><button class="copy" type="button" data-copy="/role" aria-label="Copy /role"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Assign an existing role to a member</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Roles</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Member who should receive the role (member, required)">member</span><span class="req" title="Exact role name to assign (text, required)">role</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/role &lt;member&gt; &lt;role&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="logs" data-tier="member" data-k="rsnipe show a recently removed reaction in a channel snipe everyone number  channel " id="rsnipe">
+<div class="row1"><h3><i>/</i>rsnipe</h3><button class="copy" type="button" data-copy="/rsnipe" aria-label="Copy /rsnipe"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show a recently removed reaction in a channel</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#9db7f0">Logs</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="1 = newest, 2 = the one before it, and so on (default 1) (whole number, optional)">number</span><span class="opt" title="Channel to check (defaults to this channel) (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/rsnipe [number] [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="rules create a rules acceptance gate announcements &amp; rules admin create channel verified_role rules rules_file" id="rules">
+<div class="row1"><h3><i>/</i>rules</h3><button class="copy" type="button" data-copy="/rules" aria-label="Copy /rules"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Create a rules acceptance gate</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>1 subcommand</summary><ul><li><code>create</code>Select a channel, optionally choose a verification role, then open the rules editor</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/rules &lt;create&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="serverinfo show server statistics and details info &amp; utility everyone " id="serverinfo">
+<div class="row1"><h3><i>/</i>serverinfo</h3><button class="copy" type="button" data-copy="/serverinfo" aria-label="Copy /serverinfo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show server statistics and details</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/serverinfo</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="settings server setup panel: channels, roles, prefix, bump reminders and more (admins) settings panel admin " id="settings">
+<div class="row1"><h3><i>/</i>settings</h3><button class="copy" type="button" data-copy="/settings" aria-label="Copy /settings"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Server setup panel: channels, roles, prefix, bump reminders and more (admins)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/settings</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="setup show the server setup checklist server setup admin " id="setup">
+<div class="row1"><h3><i>/</i>setup</h3><button class="copy" type="button" data-copy="/setup" aria-label="Copy /setup"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show the server setup checklist</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/setup</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="slowmode set this channel's slowmode moderation moderator seconds " id="slowmode">
+<div class="row1"><h3><i>/</i>slowmode</h3><button class="copy" type="button" data-copy="/slowmode" aria-label="Copy /slowmode"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set this channel's slowmode</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Channels</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Seconds between messages, 0 to disable (whole number, required)">seconds</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/slowmode &lt;seconds&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="logs" data-tier="member" data-k="snipe show a recently deleted message in a channel snipe everyone number  channel " id="snipe">
+<div class="row1"><h3><i>/</i>snipe</h3><button class="copy" type="button" data-copy="/snipe" aria-label="Copy /snipe"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show a recently deleted message in a channel</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#9db7f0">Logs</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="1 = newest, 2 = the one before it, and so on (default 1) (whole number, optional)">number</span><span class="opt" title="Channel to check (defaults to this channel) (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/snipe [number] [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="logs" data-tier="moderator" data-k="snipe-clear clear saved snipes in a channel (all of them, or just one number) snipe moderator number  type  channel " id="snipe-clear">
+<div class="row1"><h3><i>/</i>snipe-clear</h3><button class="copy" type="button" data-copy="/snipe-clear" aria-label="Copy /snipe-clear"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Clear saved snipes in a channel (all of them, or just one number)</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Messages</span><span class="badge" style="--dot:#9db7f0">Logs</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Clear only this snipe (1 = newest). Leave empty to clear all (whole number, optional)">number</span><span class="opt" title="Which snipes (default: deleted messages for a number, everything otherwise) (text, optional)">type</span><span class="opt" title="Channel to clear (defaults to this channel) (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/snipe-clear [number] [type] [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="moderator" data-k="sort move one role directly above or below another role roles moderator role  position  relative_to " id="sort">
+<div class="row1"><h3><i>/</i>sort</h3><button class="copy" type="button" data-copy="/sort" aria-label="Copy /sort"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Move one role directly above or below another role</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Roles</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Role you want to move (role, required)">role</span><span class="req" title="Place the selected role above or below the reference role (text, required)">position</span><span class="req" title="The role to place it above or below (role, required)">relative_to</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/sort &lt;role&gt; &lt;position&gt; &lt;relative_to&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="sort-all preview and sort every role into a safe hierarchy, with a separate bots role below members roles admin bots-role " id="sort-all">
+<div class="row1"><h3><i>/</i>sort-all</h3><button class="copy" type="button" data-copy="/sort-all" aria-label="Copy /sort-all"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Preview and sort EVERY role into a safe hierarchy, with a separate Bots role below Members</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Create/use a Bots role below Members and give it to all bots (default: yes) (yes or no, optional)">bots-role</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/sort-all [bots-role]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="suggest submit a suggestion to the community reminders, polls &amp; custom commands everyone idea " id="suggest">
+<div class="row1"><h3><i>/</i>suggest</h3><button class="copy" type="button" data-copy="/suggest" aria-label="Copy /suggest"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Submit a suggestion to the community</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Your suggestion (text, required)">idea</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/suggest &lt;idea&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="member" data-k="summarize summarize this channel's recent messages with ai ai tools everyone window " id="summarize">
+<div class="row1"><h3><i>/</i>summarize</h3><button class="copy" type="button" data-copy="/summarize" aria-label="Copy /summarize"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Summarize this channel's recent messages with AI</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="How far back to read (default: 1 hour) (text, optional)">window</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/summarize [window]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="support-guide post the complete meiyo support guide in this channel server setup admin " id="support-guide">
+<div class="row1"><h3><i>/</i>support-guide</h3><button class="copy" type="button" data-copy="/support-guide" aria-label="Copy /support-guide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Post the complete Meiyo support guide in this channel</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/support-guide</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="ticket set up and manage private support tickets tickets everyone panel  close  claim  add member remove member transcript  staff-role role logs channel archive-category category" id="ticket">
+<div class="row1"><h3><i>/</i>ticket</h3><button class="copy" type="button" data-copy="/ticket" aria-label="Copy /ticket"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Set up and manage private support tickets</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#c99ba8">Some options admin only</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>9 subcommands</summary><ul><li><code>panel</code>Post the categorized support panel in this channel</li><li><code>close</code>Close and archive the current ticket</li><li><code>claim</code>Claim the current ticket</li><li><code>add</code>Give a member access to this ticket</li><li><code>remove</code>Remove a member's access to this ticket</li><li><code>transcript</code>Generate a transcript of this ticket</li><li><code>staff-role</code>Set the role allowed to manage support tickets</li><li><code>logs</code>Set where ticket transcripts are delivered</li><li><code>archive-category</code>Choose the category where closed tickets are moved</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/ticket &lt;panel|close|claim|add|remove|…&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="unarchive bring back an archived command or group (admin) help and archive admin target " id="unarchive">
+<div class="row1"><h3><i>/</i>unarchive</h3><button class="copy" type="button" data-copy="/unarchive" aria-label="Copy /unarchive"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Bring back an archived command or group (admin)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Start typing to search archived groups and commands (leave empty to see what is archived) (text, optional)">target</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/unarchive [target]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="owner" data-k="uncap server owner only: give members meiyo's larger ai reply length ai tools server owner add user remove user list " id="uncap">
+<div class="row1"><h3><i>/</i>uncap</h3><button class="copy" type="button" data-copy="/uncap" aria-label="Copy /uncap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Server owner only: give members Meiyo's larger AI reply length</p>
+<div class="badges"><span class="badge t-owner">Server owner</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>3 subcommands</summary><ul><li><code>add</code>Give a member the larger AI reply length</li><li><code>remove</code>Take the larger AI reply length away from a member</li><li><code>list</code>Show who has the larger AI reply length</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/uncap &lt;add|remove|list&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="unlock allow @everyone to send messages in this channel moderation moderator " id="unlock">
+<div class="row1"><h3><i>/</i>unlock</h3><button class="copy" type="button" data-copy="/unlock" aria-label="Copy /unlock"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Allow @everyone to send messages in this channel</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Manage Channels</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/unlock</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="unmute lift a member's timeout early moderation moderator user  reason " id="unmute">
+<div class="row1"><h3><i>/</i>unmute</h3><button class="copy" type="button" data-copy="/unmute" aria-label="Copy /unmute"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Lift a member's timeout early</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Moderate Members</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Who to unmute (member, required)">user</span><span class="opt" title="Why they are being unmuted (text, optional)">reason</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/unmute &lt;user&gt; [reason]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="userinfo show detailed information about a server member info &amp; utility everyone user " id="userinfo">
+<div class="row1"><h3><i>/</i>userinfo</h3><button class="copy" type="button" data-copy="/userinfo" aria-label="Copy /userinfo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show detailed information about a server member</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Member to inspect (member, optional)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/userinfo [user]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="moderation" data-tier="moderator" data-k="warn warn a member with a severity. points add up and can trigger automatic action moderation moderator user  severity  reason  evidence " id="warn">
+<div class="row1"><h3><i>/</i>warn</h3><button class="copy" type="button" data-copy="/warn" aria-label="Copy /warn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Warn a member with a severity. Points add up and can trigger automatic action</p>
+<div class="badges"><span class="badge t-moderator">Moderator</span><span class="badge" style="--dot:#f0c99d">Needs Moderate Members</span><span class="badge" style="--dot:#c99ba8">Moderation</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="req" title="Who to warn (member, required)">user</span><span class="opt" title="How serious it is (default: minor) (text, optional)">severity</span><span class="opt" title="Why they are being warned (text, optional)">reason</span><span class="opt" title="Message link or note that backs it up (text, optional)">evidence</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/warn &lt;user&gt; [severity] [reason] [evidence]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="utility" data-tier="member" data-k="weather show the current weather and a 3-day outlook for a place info &amp; utility everyone location  units " id="weather">
+<div class="row1"><h3><i>/</i>weather</h3><button class="copy" type="button" data-copy="/weather" aria-label="Copy /weather"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Show the current weather and a 3-day outlook for a place</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#a9c9d4">Utility</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="City or place, e.g. Tokyo or Paris, Texas (optional if a default is set) (text, optional)">location</span><span class="opt" title="Metric (°C, km/h) or imperial (°F, mph) (text, optional)">units</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/weather [location] [units]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="admin" data-k="website-panel post the meiyo website panel with a clickable link server setup admin " id="website-panel">
+<div class="row1"><h3><i>/</i>website-panel</h3><button class="copy" type="button" data-copy="/website-panel" aria-label="Copy /website-panel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Post the Meiyo website panel with a clickable link</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/website-panel</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="member" data-k="weekly-summary ai recap of this channel's last 7 days ai tools everyone " id="weekly-summary">
+<div class="row1"><h3><i>/</i>weekly-summary</h3><button class="copy" type="button" data-copy="/weekly-summary" aria-label="Copy /weekly-summary"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>AI recap of this channel's last 7 days</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+
+<div><span class="lbl">Usage</span><code class="usage">/weekly-summary</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="welcome edit the welcome message, title and image in one window welcome &amp; leave admin channel " id="welcome">
+<div class="row1"><h3><i>/</i>welcome</h3><button class="copy" type="button" data-copy="/welcome" aria-label="Copy /welcome"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Edit the welcome message, title and image in one window</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Also change where new members are welcomed (channel, optional)">channel</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/welcome [channel]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="setup" data-tier="member" data-k="what-does explain what meiyo commands do help and archive everyone command " id="what-does">
+<div class="row1"><h3><i>/</i>what-does</h3><button class="copy" type="button" data-copy="/what-does" aria-label="Copy /what-does"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Explain what Meiyo commands do</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#d5d0a8">Setup</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Optional command to explain, without the slash (text, optional)">command</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/what-does [command]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="ai" data-tier="admin" data-k="whitelist choose who can use meiyo's ai (commands still work for everyone) ai tools admin add user remove user list  on  off " id="whitelist">
+<div class="row1"><h3><i>/</i>whitelist</h3><button class="copy" type="button" data-copy="/whitelist" aria-label="Copy /whitelist"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Choose who can use Meiyo's AI (commands still work for everyone)</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#e6d2d7">AI</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>5 subcommands</summary><ul><li><code>add</code>Let a member use Meiyo's AI</li><li><code>remove</code>Remove a member from the AI whitelist</li><li><code>list</code>Show the AI whitelist and whether it is on</li><li><code>on</code>Only whitelisted members can use Meiyo's AI</li><li><code>off</code>Everyone can use Meiyo's AI again</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/whitelist &lt;add|remove|list|on|off&gt;</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="member" data-k="who-invited find who invited a member invites everyone user " id="who-invited">
+<div class="row1"><h3><i>/</i>who-invited</h3><button class="copy" type="button" data-copy="/who-invited" aria-label="Copy /who-invited"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Find who invited a member</p>
+<div class="badges"><span class="badge t-member">Everyone</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<div><span class="lbl">Options</span><div class="args"><span class="opt" title="Member to check (member, optional)">user</span></div></div>
+<div><span class="lbl">Usage</span><code class="usage">/who-invited [user]</code></div>
+</article>
+<article class="cmd spot rv" data-cat="community" data-tier="admin" data-k="xp manage member xp xp, ranks &amp; factions admin add member amount level hide member unhide member hidden " id="xp">
+<div class="row1"><h3><i>/</i>xp</h3><button class="copy" type="button" data-copy="/xp" aria-label="Copy /xp"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<p>Manage member XP</p>
+<div class="badges"><span class="badge t-admin">Admin</span><span class="badge" style="--dot:#8fd3a4">Community</span></div>
+<details><summary><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>4 subcommands</summary><ul><li><code>add</code>Add XP to a member</li><li><code>hide</code>Hide a member from the XP leaderboard (their XP is kept)</li><li><code>unhide</code>Show a hidden member on the XP leaderboard again</li><li><code>hidden</code>List members hidden from the XP leaderboard</li></ul></details>
+<div><span class="lbl">Usage</span><code class="usage">/xp &lt;add|hide|unhide|hidden&gt;</code></div>
+</article>
+  </div>
+  <div class="empty" id="none"><div class="ei"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200M8.500 11h5"/></svg></div><b>No commands match.</b><p>Try a different word, check the spelling, or clear the filters to see all commands.</p><button class="btn" id="clear" type="button">Clear filters</button></div>
+</div></section>
+<div class="wrap cta"><div class="spot rv"><h2>Not sure where to start?</h2><p>Type /help in the server, or /what-does followed by any command to have Meiyo explain it.</p><a class="btn primary" href="/bot/">Explore the features <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+  <div class="fbrand"><a class="brand" href="/"><i aria-hidden="true"></i><span>Meiyo</span></a><p>A gaming community for Roblox, Valorant and everyone else, and the Discord bot that looks after it.</p></div>
+  <div class="fcol"><h4>Explore</h4><a href="/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg>Community</a><a href="/bot/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13v1M15 13v1"/></svg>Meiyo bot</a><a href="/commands/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2.5" y="4" width="19" height="16" rx="3"/></svg>Commands</a></div>
+  <div class="fcol"><h4>Support</h4><a href="https://discord.gg/meiyo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Discord server</a><a href="https://discord.com/users/601025419990532116" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 5"/></svg>Find Jay</a></div>
+  <div class="fcol"><h4>Legal</h4><a href="/terms/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Terms of Service</a><a href="/privacy/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Privacy Policy</a></div>
+</div>
+<div class="fbase"><span><strong>Created and managed by Jay.</strong></span><span>Meiyo is Jay’s personal Discord bot and is not affiliated with or endorsed by Discord Inc.</span></div>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body></html>
