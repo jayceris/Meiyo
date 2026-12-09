@@ -66,9 +66,9 @@ body:after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opa
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:100svh;padding:150px 0 90px;display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center}
-.hero:before{content:"";position:absolute;z-index:-1;inset:-5% -20% 0;pointer-events:none;
+.hero:before{content:"";position:absolute;z-index:-1;inset:-5% 0 0;pointer-events:none;
   background:radial-gradient(420px circle at var(--lx,66%) var(--ly,40%),#c99ba81f,transparent 62%);transition:background .2s}
-.grid-fade{position:absolute;z-index:-1;inset:0 -20%;pointer-events:none;opacity:.5;
+.grid-fade{position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.5;
   background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:72px 72px;
   -webkit-mask:radial-gradient(60% 55% at 62% 42%,#000,transparent 78%);mask:radial-gradient(60% 55% at 62% 42%,#000,transparent 78%)}
 .hero h1{margin:0;font:800 clamp(4.1rem,10.4vw,9.6rem)/.9 var(--display);letter-spacing:-.078em;word-spacing:.1em;
