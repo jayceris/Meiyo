@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0d0c0f">
+<meta name="theme-color" content="#0b0a0d">
 <meta name="description" content="Meiyo is a gaming community centred on Roblox and Valorant. Players of every game are welcome.">
 <title>Meiyo | Find your people</title>
 <link rel="canonical" href="https://meiyo.site/">
@@ -14,20 +14,25 @@
 </head>
 <body><div class="progress" aria-hidden="true"></div>
 <div class="nav-shell"><header class="nav"><a class="brand" href="/" aria-label="Meiyo home"><i aria-hidden="true"></i><span>Meiyo</span></a>
-<nav class="links" aria-label="Main"><span class="pill" aria-hidden="true"></span><a href="/" aria-current="page">Community</a><a href="/bot/">Meiyo bot</a></nav>
-<a class="nav-join" href="https://discord.gg/meiyo" target="_blank" rel="noopener">Join</a></header></div>
+<nav class="links" aria-label="Main"><span class="pill" aria-hidden="true"></span><a href="/" aria-current="page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 5"/></svg>Community</a><a href="/bot/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13v1M15 13v1"/></svg>Bot</a><a href="/commands/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2.5" y="4" width="19" height="16" rx="3"/></svg>Commands</a></nav>
+<a class="nav-join" href="https://discord.gg/meiyo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Join</a></header></div>
 <main>
 <div class="wrap hero">
+  <div class="grid-fade" aria-hidden="true"></div>
   <div>
     <h1 aria-label="Find your people."><span class="ln">Find your</span><span class="ln">people.</span></h1>
     <p class="lead">Meiyo is a gaming community centred on Roblox and Valorant. Players of every game and experience level are welcome to join, meet others and spend time together.</p>
     <div class="actions"><a class="btn primary" href="https://discord.gg/meiyo" target="_blank" rel="noopener">Enter Meiyo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a class="btn" href="#games">See what we play</a></div>
-    <div class="live" hidden><span><b id="liveOnline">0</b> online in the server right now</span></div>
+    <div class="hstats">
+      <div data-live-group hidden><strong data-live="members">0</strong><span>Members</span></div>
+      <div data-live-group hidden><strong data-live="online">0</strong><span class="on">Online now</span></div>
+      <div><strong data-count="81" data-suffix="">81</strong><span>Bot commands</span></div>
+    </div>
   </div>
   <div class="stage" aria-hidden="true">
-    <div class="halo"></div><div class="orbit o2"><i></i></div><div class="orbit"><i></i></div>
+    <div class="beam"></div><div class="halo"></div><div class="orbit o2"><i></i></div><div class="orbit"><i></i></div>
     <div class="medal"><div class="glyph"></div></div>
-    <div class="chip">Meet the community<b>Meiyo</b></div>
+    <div class="chip"><img src="/assets/meiyo-avatar.jpg" alt="" width="38" height="38"><div>Meet the community<b>Meiyo</b></div></div>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
 </div>
@@ -37,30 +42,30 @@
 <section style="padding-block:clamp(50px,7vw,90px) 0"><div class="wrap">
   <div class="discord spot rv" aria-label="Meiyo Discord server">
     <div class="banner" id="dBanner"></div>
-    <div class="id"><img id="dAvatar" src="/assets/meiyo-avatar.jpg" alt="Meiyo server icon" width="74" height="74"><div><h3 id="dName">Meiyo</h3><small>Our Discord community</small></div></div>
-    <div class="stats"><div class="stat"><strong id="dMembers">--</strong><span>Members</span></div><div class="stat"><strong id="dOnline">--</strong><span>Online now</span></div></div>
+    <div class="id"><div class="avatar"><img id="dAvatar" src="/assets/meiyo-avatar.jpg" alt="Meiyo server icon" width="76" height="76"></div><div><h3 id="dName">Meiyo</h3><small>Our Discord community</small></div></div>
+    <div class="stats"><div class="stat"><strong id="dMembers" data-live="members">--</strong><span>Members</span></div><div class="stat"><strong id="dOnline" data-live="online">--</strong><span>Online now</span></div></div>
     <a class="btn primary" href="https://discord.gg/meiyo" target="_blank" rel="noopener">Join server <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
   </div>
 </div></section>
 
-<section id="games" style="padding-top:clamp(40px,6vw,80px)"><div class="wrap">
-  <div class="head rv"><h2>What we play.</h2><p>Roblox and Valorant are our main games right now. If you play something else, bring it. We like finding out what people are into.</p></div>
+<section id="games" style="padding-top:clamp(60px,8vw,110px)"><div class="wrap">
+  <div class="head rv"><div><div class="hbadge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5v-7Z"/></svg></div><h2>What we play.</h2></div><p>Roblox and Valorant are our main games right now. If you play something else, bring it. We like finding out what people are into.</p></div>
   <div class="games">
-    <a class="game spot rv" href="https://about.roblox.com/what-is-roblox" target="_blank" rel="noopener noreferrer" aria-label="Learn about Roblox on the official Roblox website"><div class="art" style="background-image:url('https://i.blogs.es/817c6e/roblox/1366_521.jpg')"></div><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span><h3>Roblox</h3><p>Find people for your favourite experiences, or discover something new together.</p></a>
-    <a class="game spot rv" style="--d:120ms" href="https://playvalorant.com/en-us/" target="_blank" rel="noopener noreferrer" aria-label="Learn about VALORANT on the official VALORANT website"><div class="art" style="background-image:url('https://prod.assets.earlygamecdn.com/images/valorant-key-art.jpg?transform=Article+Webp')"></div><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span><h3>Valorant</h3><p>Find teammates, queue together and talk between matches.</p></a>
+    <a class="game spot rv" href="https://about.roblox.com/what-is-roblox" target="_blank" rel="noopener noreferrer" aria-label="Learn about Roblox on the official Roblox website"><div class="art" style="--img:url('https://i.blogs.es/817c6e/roblox/1366_521.jpg')"></div><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span><h3>Roblox</h3><p>Find people for your favourite experiences, or discover something new together.</p></a>
+    <a class="game spot rv" href="https://playvalorant.com/en-us/" target="_blank" rel="noopener noreferrer" aria-label="Learn about VALORANT on the official VALORANT website"><div class="art" style="--img:url('https://prod.assets.earlygamecdn.com/images/valorant-key-art.jpg?transform=Article+Webp')"></div><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span><h3>Valorant</h3><p>Find teammates, queue together and talk between matches.</p></a>
   </div>
 </div></section>
 
 <section style="padding-top:0"><div class="wrap">
-  <div class="head rv"><h2>Made to feel like a place.</h2><p>The server has a few things built in so it is easy to land, find a group and stay a while.</p></div>
+  <div class="head rv"><div><div class="hbadge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg></div><h2>Made to feel like a place.</h2></div><p>The server has a few things built in so it is easy to land, find a group and stay a while.</p></div>
   <div class="bento">
     <div class="tile spot a rv"><div><h3>Your own voice room</h3><p>Join the hub and a room appears just for you. Lock it, hide it, rename it, set a limit, or hand it over when you leave.</p></div>
-      <div class="demo room"><div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Jay's room<em>3 of 5</em></div><div class="btns"><span>Lock</span><span>Hide</span><span>Rename</span><span>Limit</span><span>Claim</span></div></div></div>
-    <div class="tile spot b rv" style="--d:100ms"><div><h3>Levels and factions</h3><p>Chatting earns XP. Pick a faction and climb its ranks with everyone else on your side.</p></div>
-      <div class="demo xp"><div class="who"><b>Level 12</b><span>2,140 of 3,000 XP</span></div><div class="bar"><i style="--w:71%"></i></div><div class="facs"><span>Iron</span><span>Dawn</span><span>Warborn</span></div></div></div>
+      <div class="demo room"><div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Your room<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><div class="btns"><span>Lock</span><span>Hide</span><span>Rename</span><span>Limit</span><span>Claim</span></div></div></div>
+    <div class="tile spot b rv"><div><h3>Levels and factions</h3><p>Chatting earns XP. Pick a faction and climb its ranks with everyone else on your side.</p></div>
+      <div class="demo xp"><div class="who"><b>Your level</b><span>Next level</span></div><div class="bar"><i style="--w:68%"></i></div><div class="facs"><span>Iron</span><span>Dawn</span><span>Warborn</span></div></div></div>
     <div class="tile spot c rv"><div><h3>A proper welcome</h3><p>Every new member gets a greeting card with their name and who invited them.</p></div>
-      <div class="demo"><div class="card-mock"><div class="av"></div><div class="tx"><b>Welcome in</b><span>You are member 1,000</span></div></div></div></div>
-    <div class="tile spot d rv" style="--d:100ms"><div><h3>Pick your games</h3><p>Choose the roles that match what you play, and the right people find you. Change them any time with one click.</p></div>
+      <div class="demo"><div class="card-mock"><div class="av"></div><div class="tx"><b>Welcome in</b><span>Say hi to the newest member</span></div></div></div></div>
+    <div class="tile spot d rv"><div><h3>Pick your games</h3><p>Choose the roles that match what you play, and the right people find you. Change them any time with one click.</p></div>
       <div class="demo roles"><span>Roblox</span><span>Valorant</span><span>Minecraft</span><span>Anything else</span></div></div>
   </div>
 </div></section>
@@ -72,7 +77,14 @@
 
 <div class="wrap cta"><div class="spot rv"><h2>See you in the server.</h2><p>Come meet the people behind the usernames.</p><a class="btn primary" href="https://discord.gg/meiyo" target="_blank" rel="noopener">Join Meiyo on Discord <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div></div>
 </main>
-<footer><div class="wrap foot"><div><strong>Created and managed by Jay.</strong> <a href="https://discord.com/users/601025419990532116" target="_blank" rel="noopener" style="margin-left:10px;color:var(--rose2)">Find me on Discord</a></div>
-<nav aria-label="Footer"><a href="/">Community</a><a href="/bot/">Meiyo bot</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="https://discord.gg/meiyo" target="_blank" rel="noopener">Discord</a></nav></div></footer>
+<footer><div class="wrap">
+<div class="fgrid">
+  <div class="fbrand"><a class="brand" href="/"><i aria-hidden="true"></i><span>Meiyo</span></a><p>A gaming community for Roblox, Valorant and everyone else, and the Discord bot that looks after it.</p></div>
+  <div class="fcol"><h4>Explore</h4><a href="/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8Z"/></svg>Community</a><a href="/bot/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13v1M15 13v1"/></svg>Meiyo bot</a><a href="/commands/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 4 4-4 4M12 16h7"/><rect x="2.5" y="4" width="19" height="16" rx="3"/></svg>Commands</a></div>
+  <div class="fcol"><h4>Support</h4><a href="https://discord.gg/meiyo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Discord server</a><a href="https://discord.com/users/601025419990532116" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 5"/></svg>Find Jay</a></div>
+  <div class="fcol"><h4>Legal</h4><a href="/terms/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Terms of Service</a><a href="/privacy/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Privacy Policy</a></div>
+</div>
+<div class="fbase"><span><strong>Created and managed by Jay.</strong></span><span>Meiyo is Jay’s personal Discord bot and is not affiliated with or endorsed by Discord Inc.</span></div>
+</div></footer>
 <script src="/assets/site.js" defer></script>
 </body></html>
