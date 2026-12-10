@@ -494,3 +494,29 @@ html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s va
 .member .mabout h3{margin:0 0 6px;font:700 .78rem var(--body);letter-spacing:.02em;color:var(--faint)}
 .member .mabout p{margin:0;color:var(--ink);font-size:1.02rem}
 .member .mlinks{margin-top:26px}
+
+/* team card, compact: the whole page fits on one screen */
+.team-hero{padding-top:112px}
+.team-hero h1{font-size:clamp(3.4rem,9vw,5.6rem)}
+.team-hero p{margin-top:10px}
+.team{padding:20px 0 70px}
+.member.compact{max-width:440px}
+.member.compact .mb{height:96px}
+.member.compact .mbody{padding:0 28px 26px}
+.member.compact .mav{width:84px;height:84px;margin-top:-42px;box-shadow:0 0 0 5px var(--panel),0 0 0 6px var(--line2),0 14px 32px -12px #000}
+.member.compact .mname{margin-top:14px}
+.member.compact .mname h2{font-size:1.45rem}
+.member.compact .mhandle{margin:3px 0 0;font-size:.92rem}
+.member.compact .mhandle .sl{margin:0 4px}
+.member.compact .mlinks{margin-top:18px;gap:10px}
+.member.compact .mlinks .btn{padding:10px 16px;font-size:.86rem}
+.member.compact .mbio{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.member.compact .mbio p{margin:0;color:var(--ink);font-size:1rem}
+.member.compact .mbio span{display:block;margin-top:6px;color:var(--faint);font-size:.82rem}
+@media(max-width:680px){
+  .team-hero{padding-top:104px}
+  .member.compact .mb{height:84px}
+  .member.compact .mbody{padding:0 20px 22px}
+  .member.compact .mav{width:76px;height:76px;margin-top:-38px}
+  .member.compact .mlinks .btn{flex:1 1 auto;justify-content:center}
+}
