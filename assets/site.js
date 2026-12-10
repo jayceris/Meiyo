@@ -213,14 +213,21 @@
       dir.classList.toggle("wide-off",cat!=="all"||tier!=="all"||!!term);
     };
     const setTabs=()=>{tabs.forEach(t=>t.setAttribute("aria-pressed",t.dataset.cat===cat?"true":"false"));const w=$(".tabs");if(w)w.dispatchEvent(new Event("tabchange"))};
-    const swap=fn=>{dir.classList.add("filtering");fn()};
+    /* after any filter change, bring the results to the top of the screen, just under the sticky bar */
+    const toTop=smooth=>{
+      const tools=$(".tools",dir), stuck=tools&&getComputedStyle(tools).position==="sticky";
+      const head=(nav?nav.getBoundingClientRect().bottom:72)+(stuck?tools.offsetHeight:0)+8;
+      const y=Math.max(0,out.getBoundingClientRect().top+scrollY-head);
+      if(Math.abs(y-scrollY)>2)scrollTo({top:y,behavior:smooth&&!reduce?"smooth":"auto"});
+    };
+    const swap=(fn,smooth)=>{dir.classList.add("filtering");fn();toTop(smooth!==false)};
     tabs.forEach(b=>b.addEventListener("click",()=>{
       cat=b.dataset.cat;setTabs();
       history.replaceState(null,"",cat==="all"?location.pathname+location.search:"#"+cat);
       swap(apply);
     }));
     seg.forEach(b=>b.addEventListener("click",()=>{tier=b.dataset.tier;seg.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));swap(apply)}));
-    q.addEventListener("input",()=>swap(apply));
+    q.addEventListener("input",()=>swap(apply,false));
     const clear=$("#clear");
     if(clear)clear.addEventListener("click",()=>{q.value="";cat="all";tier="all";setTabs();seg.forEach((x,i)=>x.setAttribute("aria-pressed",i===0?"true":"false"));history.replaceState(null,"",location.pathname);swap(apply)});
     dirKey=e=>{
