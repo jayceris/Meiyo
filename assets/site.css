@@ -410,3 +410,10 @@ footer{border-top:1px solid var(--line);padding:64px 0 36px;background:linear-gr
 }
 @keyframes pop{from{opacity:0;transform:translateY(8px)}}
 .filtering .feat:not(.hide),.filtering .cmd:not(.hide){animation:pop .45s var(--ease) backwards}
+
+/* page swap and touch polish */
+@keyframes pg-in{from{opacity:0;transform:translateY(8px)}}
+.pg-enter{animation:pg-in .32s var(--ease) both}
+*{-webkit-tap-highlight-color:transparent}
+a,button,.tab,.seg button,.copy,summary{-webkit-touch-callout:none;touch-action:manipulation}
+.links a,.nav-join,.brand,.btn,.tab,.seg button{-webkit-user-select:none;user-select:none}
