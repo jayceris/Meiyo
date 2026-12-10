@@ -94,13 +94,6 @@ body:after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opa
 @keyframes ping{70%{box-shadow:0 0 0 9px #8fd3a400}100%{box-shadow:0 0 0 0 #8fd3a400}}
 
 .stage{position:relative;aspect-ratio:1;width:min(100%,520px);margin-inline:auto;perspective:1100px;opacity:0;animation:fade 1.2s var(--ease) .2s forwards}
-.stage .halo{position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle,#c99ba857,transparent 66%);filter:blur(28px);animation:breathe 7s ease-in-out infinite}
-.stage .beam{position:absolute;left:50%;top:-30%;width:70%;height:90%;translate:-50% 0;background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,#e6d2d71a 180deg,transparent 200deg);filter:blur(14px);opacity:.8;pointer-events:none}
-.orbits{position:absolute;inset:0;overflow:clip;pointer-events:none}
-.orbit{position:absolute;inset:7%;border-radius:50%;border:1px solid #ffffff14}
-.orbit.o2{inset:0;border-color:#ffffff0a}
-.orbit i{position:absolute;top:50%;left:-4px;width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 16px 2px #e6d2d799}
-.orbit{animation:spin 38s linear infinite}.orbit.o2{animation-duration:62s;animation-direction:reverse}
 .medal{position:absolute;inset:14%;border-radius:34%;transform-style:preserve-3d;transform:rotateX(var(--ry,0deg)) rotateY(var(--rx,0deg));transition:transform .25s ease-out;
   background:linear-gradient(150deg,#ffffff22,#ffffff05 40%,#ffffff0e);box-shadow:0 0 0 1px #ffffff26,0 50px 100px -20px #000,0 0 80px -20px #c99ba855,inset 0 1px 0 #ffffff40,inset 0 -40px 70px #c99ba812;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .medal:before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(260px circle at var(--mx,35%) var(--my,25%),#ffffff30,transparent 62%);pointer-events:none}
@@ -553,3 +546,27 @@ html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s va
 
 /* one heading size across the site */
 .hero h1,.bot-hero h1,.cmd-hero h1{font-size:clamp(3.6rem,9vw,7.4rem)}
+
+/* hero object: three physical tiles, matte, no glow rings */
+.stage{perspective:1400px}
+.stage:before{content:"";position:absolute;left:12%;right:12%;bottom:15%;height:12%;background:radial-gradient(closest-side,#000d,transparent);filter:blur(10px);pointer-events:none}
+.stk{position:absolute;inset:4% 14% 22% 14%;transform-style:preserve-3d}
+.stk-t{position:absolute;inset:0;border-radius:30%;background:linear-gradient(165deg,#1d171f,#121014);box-shadow:0 0 0 1px #ffffff12,inset 0 1px 0 #ffffff14,0 24px 40px -22px #000;display:flex;align-items:flex-end;padding:0 0 9% 11%}
+.stk-t b{font:700 clamp(1rem,2.4vw,1.45rem) var(--display);letter-spacing:-.03em;color:#ffffff3a}
+.stk-t.a{transform:translate(-12%,3%) rotate(-8deg)}
+.stk-t.b{transform:translate(12%,2%) rotate(7deg)}
+.medal{inset:0;border-radius:30%;background:linear-gradient(160deg,#2a222c,#18131b 55%,#120f14);backdrop-filter:none;-webkit-backdrop-filter:none;
+  box-shadow:0 0 0 1px #ffffff1c,inset 0 1px 0 #ffffff30,inset 0 -2px 0 #0006,0 40px 50px -26px #000,0 18px 30px -18px #000}
+.medal:before{background:radial-gradient(220px circle at var(--mx,35%) var(--my,25%),#ffffff1c,transparent 62%)}
+.medal:after{display:none}
+.medal .glyph{inset:25% 23%;transform:translateZ(30px);filter:drop-shadow(0 1px 0 #ffffff55) drop-shadow(0 14px 14px #0009)}
+.stage .chip{left:50%;right:auto;bottom:2%;translate:-50% 0;animation:none;border-radius:999px;padding:8px 20px 8px 8px;background:#17131a;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 0 0 1px var(--line2),0 14px 24px -14px #000;white-space:nowrap}
+.stage .chip img{width:34px;height:34px;border-radius:50%}
+@media(max-width:980px){.stage .chip{right:auto}}
+
+.stk{inset:4% 19% 22% 19%}
+.stk-t{background:linear-gradient(165deg,#241d27,#15111a);padding:0;align-items:center}
+.stk-t b{writing-mode:vertical-rl;color:#ffffff47;font-size:clamp(.9rem,2vw,1.2rem);letter-spacing:.01em}
+.stk-t.a{transform:translate(-21%,4%) rotate(-9deg);justify-content:flex-start;padding-left:5.5%}
+.stk-t.a b{transform:rotate(180deg)}
+.stk-t.b{transform:translate(21%,3%) rotate(8deg);justify-content:flex-end;padding-right:5.5%}
