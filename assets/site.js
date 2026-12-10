@@ -31,10 +31,21 @@
     $$("a",links).forEach(a=>{a.addEventListener("mouseenter",()=>place(a));a.addEventListener("focus",()=>place(a))});
     links.addEventListener("mouseleave",()=>place(cur));
     links.addEventListener("focusout",()=>place(cur));
-    const settle=()=>place(cur,true);
-    addEventListener("load",settle);addEventListener("resize",settle);
+    let hold=false;
+    const settle=()=>{if(!hold)place(cur,true)};
+    addEventListener("resize",settle);
     if(document.fonts&&document.fonts.ready)document.fonts.ready.then(settle);
-    settle();
+    /* page to page: start the pill where it sat on the last page, then glide to this page's link */
+    let prev=null;
+    try{prev=JSON.parse(sessionStorage.getItem("meiyo-pill")||"null")}catch(e){}
+    if(cur&&prev&&!reduce&&(Math.abs(prev.x-cur.offsetLeft)>1||Math.abs(prev.w-cur.offsetWidth)>1)){
+      pill.style.transition="none";pill.style.opacity=1;
+      pill.style.width=prev.w+"px";pill.style.transform="translateX("+prev.x+"px)";
+      pill.offsetWidth;pill.style.transition="";
+      hold=true;setTimeout(()=>{hold=false;place(cur,true)},650);
+      requestAnimationFrame(()=>requestAnimationFrame(()=>place(cur)));
+    }else settle();
+    try{if(cur)sessionStorage.setItem("meiyo-pill",JSON.stringify({x:cur.offsetLeft,w:cur.offsetWidth}))}catch(e){}
   }
 
   /* light that follows the pointer: headline, medallion, ambient pool */
