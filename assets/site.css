@@ -520,3 +520,14 @@ html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s va
   .member.compact .mav{width:76px;height:76px;margin-top:-38px}
   .member.compact .mlinks .btn{flex:1 1 auto;justify-content:center}
 }
+
+/* team: heading matches the other pages (left, same size), card sits beside it */
+.team{padding:0 0 90px}
+.team-split{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:48px;align-items:start}
+.team-split .cmd-hero{padding-bottom:34px}
+.team-split .member{margin:118px 0 0;width:100%}
+@media(max-width:980px){
+  .team-split{grid-template-columns:1fr;gap:10px}
+  .team-split .member{margin:0 auto 0 0;max-width:440px}
+}
+@media(max-width:680px){.team-split .member{max-width:none;margin:0}.team-split .cmd-hero{padding-top:128px}}
