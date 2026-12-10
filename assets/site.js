@@ -116,7 +116,11 @@
   if(!("IntersectionObserver" in window)||reduce){rv.forEach(e=>e.classList.add("in"))}
   else{
     const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
-    rv.forEach(e=>io.observe(e));
+    if(document.documentElement.classList.contains("soft")){
+      /* swapped in by navigation: what is already on screen appears at once, the rest reveals on scroll */
+      rv.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight*.94){e.style.transition="none";e.classList.add("in");e.offsetWidth;e.style.transition=""}})
+    }
+    rv.forEach(e=>{if(!e.classList.contains("in"))io.observe(e)});
   }
 
   /* statement that lights up word by word as you read */
@@ -252,12 +256,12 @@
   };
   const swapTo=(html,u)=>{
     const d=new DOMParser().parseFromString(html,"text/html");
+    document.documentElement.classList.add("soft");
     const tag=$('script[src*="site.js"]');
     [...document.body.children].forEach(n=>{if(!n.matches(".progress,.nav-shell")&&n.tagName!=="SCRIPT")n.remove()});
     [...d.body.children].forEach(n=>{
       if(n.matches(".progress,.nav-shell")||n.tagName==="SCRIPT")return;
       const c=document.importNode(n,true);
-      if(c.tagName==="MAIN"&&!reduce){c.classList.add("pg-enter");c.addEventListener("animationend",()=>c.classList.remove("pg-enter"),{once:true})}
       document.body.insertBefore(c,tag);
     });
     document.title=d.title;
