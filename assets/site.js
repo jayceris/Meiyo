@@ -253,7 +253,7 @@
   });
 
   /* soft navigation: the nav stays alive, only the page swaps, and the pill glides */
-  const PAGES=new Set(["/","/bot/","/commands/","/terms/","/privacy/"]);
+  const PAGES=new Set(["/","/bot/","/commands/","/team/","/terms/","/privacy/"]);
   const norm=u=>{let p=u.pathname;if(!/\.[a-z0-9]+$/i.test(p)&&!p.endsWith("/"))p+="/";return PAGES.has(p)?p:null};
   curPath=norm(location);
   const cache=new Map();
