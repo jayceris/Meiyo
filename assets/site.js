@@ -263,11 +263,11 @@
   };
   const swapTo=(html,u)=>{
     const d=new DOMParser().parseFromString(html,"text/html");
-    document.documentElement.classList.add("soft");
+    document.documentElement.classList.add("soft","seen");
     const tag=$('script[src*="site.js"]');
     [...document.body.children].forEach(n=>{if(!n.matches(".progress,.nav-shell")&&n.tagName!=="SCRIPT")n.remove()});
     [...d.body.children].forEach(n=>{
-      if(n.matches(".progress,.nav-shell")||n.tagName==="SCRIPT")return;
+      if(n.matches(".progress,.nav-shell,.splash")||n.tagName==="SCRIPT")return;
       const c=document.importNode(n,true);
       document.body.insertBefore(c,tag);
     });

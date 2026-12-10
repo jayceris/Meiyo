@@ -449,3 +449,32 @@ a,button,.tab,.seg button,.copy,summary{-webkit-touch-callout:none;touch-action:
   .nav-join{padding:8px 11px;font-size:.78rem;margin-left:0}
 }
 @media(max-width:350px){.links a{padding:8px 6px;font-size:.74rem}.nav-join{padding:8px 9px}}
+
+/* opening sequence: logo on black, then it blurs away and the page comes in out of the blur.
+   Plays once per visit. html.seen (set in <head>) switches it off, as does reduced motion. */
+.splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#09080b;pointer-events:none;
+  animation:splash-bg .7s ease 1.05s forwards,splash-gone 0s linear 1.8s forwards}
+.splash:before{content:"";position:absolute;width:min(70vw,520px);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,#c99ba833,transparent);
+  opacity:0;animation:splash-glow 1.5s ease .1s forwards}
+.splash i{position:relative;width:76px;height:68px;display:block;background:linear-gradient(135deg,#fff,var(--rose2));
+  -webkit-mask:url(/assets/meiyo-mark.svg) center/contain no-repeat;mask:url(/assets/meiyo-mark.svg) center/contain no-repeat;
+  opacity:0;animation:splash-in .55s var(--ease) .1s forwards,splash-out .7s var(--ease2) .95s forwards}
+html.seen .splash{display:none}
+@keyframes splash-in{from{opacity:0;transform:scale(.9);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes splash-out{to{opacity:0;transform:scale(2.1);filter:blur(18px)}}
+@keyframes splash-bg{to{opacity:0}}
+@keyframes splash-glow{0%{opacity:0}35%,60%{opacity:1}100%{opacity:0}}
+@keyframes splash-gone{to{visibility:hidden}}
+@keyframes blurin{from{opacity:0;filter:blur(16px)}to{opacity:1;filter:blur(0)}}
+@keyframes fadeblur{from{opacity:0;transform:translateY(14px);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes navin{from{opacity:0;transform:translateY(-10px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+html:not(.seen) .nav-shell{animation:navin .8s var(--ease) 1.2s both}
+html:not(.seen) .hero h1{animation:blurin 1.2s var(--ease) 1.2s both}
+html:not(.seen) .hero h1 .ln{animation-delay:1.2s}
+html:not(.seen) .hero h1 .ln:nth-child(2){animation-delay:1.34s}
+html:not(.seen) .stage{animation:fadeblur 1.3s var(--ease) 1.45s forwards}
+html:not(.seen) .hero .lead{animation:fadeblur 1s var(--ease) 1.6s forwards}
+html:not(.seen) .hero .hstats{animation:fadeblur 1s var(--ease) 1.78s forwards}
+html:not(.seen) .hero .actions{animation:fadeblur 1s var(--ease) 1.92s forwards}
+html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s var(--ease) 1.3s backwards}
+.soft .hero h1{animation:none}
