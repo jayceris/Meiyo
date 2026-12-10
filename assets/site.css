@@ -418,3 +418,34 @@ footer{border-top:1px solid var(--line);padding:64px 0 36px;background:linear-gr
 *{-webkit-tap-highlight-color:transparent}
 a,button,.tab,.seg button,.copy,summary{-webkit-touch-callout:none;touch-action:manipulation}
 .links a,.nav-join,.brand,.btn,.tab,.seg button{-webkit-user-select:none;user-select:none}
+
+/* team */
+.team-hero{text-align:center}
+.team-hero p{margin-inline:auto}
+.team{padding:24px 0 120px}
+.member{max-width:720px;margin-inline:auto}
+.member .mb{height:176px;position:relative;border-bottom:1px solid var(--line);
+  background:radial-gradient(420px 220px at 18% 110%,#c99ba844,transparent 70%),radial-gradient(380px 200px at 88% -20%,#e6d2d71c,transparent 70%),linear-gradient(180deg,#1b171d,#131016)}
+.member .mb:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.member .mbody{padding:0 40px 36px}
+.member .mav{position:relative;z-index:1;width:104px;height:104px;margin-top:-52px;border-radius:50%;display:grid;place-items:center;font:800 2.7rem/1 var(--display);letter-spacing:-.06em;color:var(--rose);
+  background:linear-gradient(160deg,#2d242b,#17141a);box-shadow:0 0 0 6px var(--panel),0 0 0 7px var(--line2),0 18px 40px -14px #000}
+.member h2{margin:20px 0 0;font:800 1.7rem/1.2 var(--display);letter-spacing:-.045em}
+.member .sl{color:var(--faint);font-weight:500;margin:0 4px}
+.member .role{font:600 .95rem var(--body);letter-spacing:0;color:var(--soft)}
+.member .mdesc{margin:10px 0 0;color:var(--muted);max-width:34em}
+.member .mlinks{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.member .mfoot{margin:30px 0 0;padding-top:22px;border-top:1px solid var(--line);color:var(--faint);font-size:.92rem}
+@media(max-width:680px){
+  .member .mb{height:132px}
+  .member .mbody{padding:0 22px 28px}
+  .member .mav{width:88px;height:88px;margin-top:-44px;font-size:2.3rem}
+  .member .mlinks .btn{flex:1 1 100%}
+}
+@media(max-width:440px){
+  .nav{padding:4px 4px 4px 10px;gap:0;max-width:calc(100vw - 12px)}
+  .brand{margin-right:2px}.brand i{width:18px}
+  .links a{padding:8px 8px;font-size:.78rem}
+  .nav-join{padding:8px 11px;font-size:.78rem;margin-left:0}
+}
+@media(max-width:350px){.links a{padding:8px 6px;font-size:.74rem}.nav-join{padding:8px 9px}}
