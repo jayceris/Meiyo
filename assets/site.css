@@ -539,3 +539,14 @@ html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s va
 .member .mdisc .ico{font-size:18px}
 .member .mdisc:hover{color:var(--ink);background:#ffffff1a;border-color:#ffffff33;transform:translateY(-1px)}
 .member.compact .mdesc{margin:14px 0 0;color:var(--soft);font-size:.98rem;line-height:1.6;max-width:30em}
+
+/* team card: laid out like a Discord profile popout */
+.team-split .cmd-hero .tdesc{margin-top:26px;max-width:26em;color:var(--soft);font-size:1.05rem;line-height:1.7}
+.member.compact .mhandle{margin:2px 0 0;font-size:.95rem;color:var(--muted)}
+.member.compact .mname h2{font-size:1.5rem}
+.member.compact .mpanel{margin-top:18px;padding:4px 16px;border-radius:14px;background:#0d0c10;border:1px solid var(--line)}
+.member.compact .msec{padding:13px 0}
+.member.compact .msec+.msec{border-top:1px solid var(--line)}
+.member.compact .msec h3{margin:0 0 5px;font:700 .72rem var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.member.compact .msec p{margin:0;color:var(--ink);font-size:.98rem}
+.member.compact .mbody{padding-bottom:22px}
