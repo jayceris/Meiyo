@@ -531,9 +531,3 @@ html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s va
   .team-split .member{margin:0 auto 0 0;max-width:440px}
 }
 @media(max-width:680px){.team-split .member{max-width:none;margin:0}.team-split .cmd-hero{padding-top:128px}}
-
-/* logo test: the new Meiyo logo in place of the M mark. Delete this block to go back to the M. */
-.brand i{width:28px;height:28px;border-radius:9px;background:url(/assets/meiyo-logo.webp) center/cover;-webkit-mask:none;mask:none;box-shadow:0 0 0 1px #ffffff22}
-.medal .glyph{inset:11%;border-radius:28%;background:url(/assets/meiyo-logo.webp) center/cover;-webkit-mask:none;mask:none;box-shadow:0 0 0 1px #ffffff26,0 30px 60px -18px #000;filter:none}
-.splash i{width:128px;height:128px;border-radius:30px;background:url(/assets/meiyo-logo.webp) center/cover;-webkit-mask:none;mask:none;box-shadow:0 0 0 1px #ffffff22,0 30px 80px -20px #000,0 0 90px -20px #c99ba866}
-@media(max-width:440px){.brand i{width:26px;height:26px}}
