@@ -478,3 +478,19 @@ html:not(.seen) .hero .hstats{animation:fadeblur 1s var(--ease) 1.78s forwards}
 html:not(.seen) .hero .actions{animation:fadeblur 1s var(--ease) 1.92s forwards}
 html:not(.seen) .bot-hero>*,html:not(.seen) .cmd-hero>*{animation:fadeblur 1s var(--ease) 1.3s backwards}
 .soft .hero h1{animation:none}
+
+/* team card: Discord profile style */
+.member .mb{background:radial-gradient(420px 200px at 15% 120%,#c99ba81f,transparent 70%),#050406}
+.member .mav{overflow:hidden;padding:0;background:#17141a}
+.member .mav img{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.member .mname{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px}
+.member .mname h2{margin:0}
+.chip2{display:inline-flex;align-items:center;height:26px;padding:0 11px;border-radius:999px;border:1px solid var(--line2);background:#ffffff0a;color:var(--soft);font:600 .82rem var(--body)}
+.chip2.tag{padding:0 11px 0 12px;font-weight:700;letter-spacing:.02em}
+.member .mhandle{margin:4px 0 0;color:var(--muted);font-size:.98rem}
+.member .mrole{margin:14px 0 0;color:var(--soft);font-weight:600;font-size:.95rem}
+.member .mabout{margin-top:22px;padding:16px 18px;border-radius:16px;background:#ffffff06;border:1px solid var(--line)}
+.member .mabout+.mabout{margin-top:12px}
+.member .mabout h3{margin:0 0 6px;font:700 .78rem var(--body);letter-spacing:.02em;color:var(--faint)}
+.member .mabout p{margin:0;color:var(--ink);font-size:1.02rem}
+.member .mlinks{margin-top:26px}
