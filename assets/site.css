@@ -587,14 +587,17 @@ html:not(.seen) .frag{animation-delay:calc(var(--d) + 1.7s),calc(var(--d) + 2.6s
 .game .go{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0b0a0d99}
 @media(prefers-reduced-motion:reduce){.game .art img{transition:none}}
 
-/* game cards: unveil on scroll, photo settles, text and arrow follow */
-.game .art:before{content:"";position:absolute;inset:0;z-index:2;background:#0b0a0d;transform-origin:50% 0;transition:transform 1.4s var(--ease) .1s;pointer-events:none}
+/* game cards: light-weight unveil. Only opacity and transform on small layers; the big photo is never animated or filtered */
+.game.rv{opacity:1;transform:none;transition:none}
+.game .art{will-change:auto;transition:none}
+.game:hover .art{transform:none}
+.game .art img{transform:none;scale:1;filter:none;transition:opacity .8s ease-out}
+.game .art:after{content:"";position:absolute;inset:0;background:#0b0a0d36;pointer-events:none}
+.game .art:before{content:"";position:absolute;inset:0;z-index:2;background:#0b0a0d;transform-origin:50% 0;transition:transform 1.1s cubic-bezier(.22,1,.36,1) .1s;pointer-events:none;will-change:transform}
 .game.in .art:before{transform:scaleY(0)}
-.game .art img{transform:translate(var(--px,0px),var(--py,0px));scale:1.2;transition:opacity .9s var(--ease),transform .6s var(--ease),scale 1.9s var(--ease)}
-.game.in .art img.ld{scale:1}
-.game h3,.game p{opacity:0;translate:0 18px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
-.game.in h3{opacity:1;translate:0 0;transition-delay:.5s}
-.game.in p{opacity:1;translate:0 0;transition-delay:.64s}
-.game .go{opacity:0;scale:.6;transition:opacity .7s var(--ease) .8s,scale .7s var(--ease) .8s,background .3s,color .3s,transform .5s var(--ease)}
-.game.in .go{opacity:1;scale:1}
-@media(prefers-reduced-motion:reduce){.game .art:before{display:none}.game .art img{scale:1;transition:opacity .4s}.game h3,.game p,.game .go{opacity:1;translate:none;scale:1;transition:none}}
+.game h3,.game p{opacity:0;translate:0 14px;transition:opacity .7s ease-out,translate .7s cubic-bezier(.22,1,.36,1)}
+.game.in h3{opacity:1;translate:0 0;transition-delay:.4s}
+.game.in p{opacity:1;translate:0 0;transition-delay:.52s}
+.game .go{opacity:0;transition:opacity .6s ease-out .65s,background .3s,color .3s,transform .4s}
+.game.in .go{opacity:1}
+@media(prefers-reduced-motion:reduce){.game .art:before{display:none}.game h3,.game p,.game .go{opacity:1;translate:none;transition:none}}
