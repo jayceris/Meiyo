@@ -579,28 +579,7 @@ html:not(.seen) .frag{animation-delay:calc(var(--d) + 1.7s),calc(var(--d) + 2.6s
 @media(prefers-reduced-motion:reduce){.frag{opacity:1;animation:none}.eq s,.typing s,.bar u{animation:none}.bar u{transform:scaleX(.7)}}
 @media(max-width:520px){.frag{font-size:.7rem;padding:8px 11px 8px 9px;gap:8px}.bar{width:60px}.frag img{width:22px;height:22px}}
 
-/* game cards: lazy photos that fade in, transform-only hover so scrolling stays smooth */
-.game .art{background-image:radial-gradient(520px 300px at 80% 10%,#c99ba83a,transparent 70%),linear-gradient(135deg,#251d26,#121015);background-size:auto;overflow:hidden;filter:none;will-change:transform;transition:transform 1.1s var(--ease)}
-.game:hover .art{transform:scale(1.05);filter:none}
-.game .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:saturate(.92) brightness(.84);transition:opacity .9s var(--ease)}
-.game .art img.ld{opacity:1}
-.game .go{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0b0a0d99}
-@media(prefers-reduced-motion:reduce){.game .art img{transition:none}}
 
-/* game cards: light-weight unveil. Only opacity and transform on small layers; the big photo is never animated or filtered */
-.game.rv{opacity:1;transform:none;transition:none}
-.game .art{will-change:auto;transition:none}
-.game:hover .art{transform:none}
-.game .art img{transform:none;scale:1;filter:none;transition:opacity .8s ease-out}
-.game .art:after{content:"";position:absolute;inset:0;background:#0b0a0d36;pointer-events:none}
-.game .art:before{content:"";position:absolute;inset:0;z-index:2;background:#0b0a0d;transform-origin:50% 0;transition:transform 1.1s cubic-bezier(.22,1,.36,1) .1s;pointer-events:none;will-change:transform}
-.game.in .art:before{transform:scaleY(0)}
-.game h3,.game p{opacity:0;translate:0 14px;transition:opacity .7s ease-out,translate .7s cubic-bezier(.22,1,.36,1)}
-.game.in h3{opacity:1;translate:0 0;transition-delay:.4s}
-.game.in p{opacity:1;translate:0 0;transition-delay:.52s}
-.game .go{opacity:0;transition:opacity .6s ease-out .65s,background .3s,color .3s,transform .4s}
-.game.in .go{opacity:1}
-@media(prefers-reduced-motion:reduce){.game .art:before{display:none}.game h3,.game p,.game .go{opacity:1;translate:none;transition:none}}
 
 /* game cards: readable copy over busy photos */
 .game:before{background:linear-gradient(180deg,#0b0a0d00 30%,#0b0a0d99 56%,#0b0a0de6 80%,#0b0a0d 100%)!important}
@@ -615,3 +594,15 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .medal:after{display:none;animation:none}
 .marquee .track{will-change:transform}
 .member .mdisc{backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* game cards: static. Photo loads once, nothing on the cards animates or filters */
+.game.rv{opacity:1;transform:none;transition:none}
+.game .art{filter:none;transform:none;transition:none;will-change:auto;overflow:hidden;
+  background-image:radial-gradient(520px 300px at 80% 10%,#c99ba83a,transparent 70%),linear-gradient(135deg,#251d26,#121015);background-size:auto}
+.game:hover .art{transform:none;filter:none}
+.game .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:none;filter:none;transform:none;scale:1}
+.game .art:before{display:none}
+.game .art:after{content:"";position:absolute;inset:0;background:#0b0a0d36;pointer-events:none}
+.game h3,.game p,.game .go{opacity:1;translate:none;scale:none;transition:none}
+.game .go{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0b0a0d99;transition:background .2s,color .2s}
+.game:after{display:none}
