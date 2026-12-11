@@ -133,12 +133,13 @@
   });
   if(!("IntersectionObserver" in window)||reduce){rv.forEach(e=>e.classList.add("in"))}
   else{
-    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+    /* reveals repeat: a card appears as it enters the screen and is reset once fully off it, so it plays again on the way back */
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.intersectionRatio>=.12)en.target.classList.add("in");else if(!en.isIntersecting)en.target.classList.remove("in")}),{threshold:[0,.12],rootMargin:"0px 0px -6% 0px"});
     if(document.documentElement.classList.contains("soft")){
       /* swapped in by navigation: what is already on screen appears at once, the rest reveals on scroll */
       rv.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight*.94){e.style.transition="none";e.classList.add("in");e.offsetWidth;e.style.transition=""}})
     }
-    rv.forEach(e=>{if(!e.classList.contains("in"))io.observe(e)});
+    rv.forEach(e=>{if(!e.classList.contains("game"))io.observe(e)});
   }
 
   /* statement that lights up word by word as you read */
