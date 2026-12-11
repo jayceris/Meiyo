@@ -82,6 +82,8 @@
   }
 
   function initPage(){
+  /* game art: fade each photo in once it has really loaded */
+  $$(".game .art img").forEach(i=>{const d=()=>i.classList.add("ld");i.complete&&i.naturalWidth?d():i.addEventListener("load",d,{once:true})});
   tabMoves=[];dirKey=null;
   if(fine&&!reduce)$$(".btn.primary").forEach(magnet);
   /* light that follows the pointer: headline, medallion, ambient pool */
