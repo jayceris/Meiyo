@@ -601,3 +601,8 @@ html:not(.seen) .frag{animation-delay:calc(var(--d) + 1.7s),calc(var(--d) + 2.6s
 .game .go{opacity:0;transition:opacity .6s ease-out .65s,background .3s,color .3s,transform .4s}
 .game.in .go{opacity:1}
 @media(prefers-reduced-motion:reduce){.game .art:before{display:none}.game h3,.game p,.game .go{opacity:1;translate:none;transition:none}}
+
+/* game cards: readable copy over busy photos */
+.game:before{background:linear-gradient(180deg,#0b0a0d00 30%,#0b0a0d99 56%,#0b0a0de6 80%,#0b0a0d 100%)!important}
+.game h3{color:#fff;text-shadow:0 2px 24px #000c,0 1px 2px #0008}
+.game p{color:#fff;font-weight:500;font-size:1.06rem;line-height:1.6;max-width:23em;text-shadow:0 1px 3px #000c,0 2px 22px #000}
