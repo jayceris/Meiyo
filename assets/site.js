@@ -82,6 +82,24 @@
   }
 
   function initPage(){
+  /* game photos: paint each once into a small canvas sized to its card, then drop the big decoded image.
+     Scrolling then only moves a ready bitmap, so nothing re-decodes or re-rasterises */
+  $$(".game .art").forEach(art=>{
+    const im=$("img",art);if(!im)return;let lastW=0;
+    const paint=()=>{
+      const w=art.clientWidth,h=art.clientHeight;if(!w||!h||!im.naturalWidth)return;
+      const dpr=Math.min(devicePixelRatio||1,2);let cv=$("canvas",art);
+      if(!cv){cv=document.createElement("canvas");art.appendChild(cv)}
+      cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);
+      const ctx=cv.getContext("2d");if(!ctx)return;
+      const k=Math.max(cv.width/im.naturalWidth,cv.height/im.naturalHeight),dw=im.naturalWidth*k,dh=im.naturalHeight*k;
+      ctx.drawImage(im,(cv.width-dw)/2,(cv.height-dh)/2,dw,dh);
+      art.classList.add("painted");lastW=w;window.__art=null;
+    };
+    const go=()=>{im.decode?im.decode().then(paint,paint):paint()};
+    im.complete&&im.naturalWidth?go():im.addEventListener("load",go,{once:true});
+    let t;addEventListener("resize",()=>{clearTimeout(t);t=setTimeout(()=>{if(Math.abs(art.clientWidth-lastW)>8)paint()},250)},{passive:true});
+  });
   tabMoves=[];dirKey=null;
   if(fine&&!reduce)$$(".btn.primary").forEach(magnet);
   /* light that follows the pointer: headline, medallion, ambient pool */
