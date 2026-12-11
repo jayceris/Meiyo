@@ -56,7 +56,7 @@
   /* cursor-lit cards */
   if(fine){
     document.addEventListener("pointermove",e=>{
-      const t=e.target.closest&&e.target.closest(".spot");
+      const t=e.target.closest&&e.target.closest(".spot:not(.game)");
       if(!t)return;
       const r=t.getBoundingClientRect();
       t.style.setProperty("--x",(e.clientX-r.left)+"px");t.style.setProperty("--y",(e.clientY-r.top)+"px");
@@ -82,8 +82,6 @@
   }
 
   function initPage(){
-  /* game art: fade each photo in once it has really loaded */
-  $$(".game .art img").forEach(i=>{const d=()=>i.classList.add("ld");const go=()=>{i.decode?i.decode().then(d,d):d()};i.complete&&i.naturalWidth?go():i.addEventListener("load",go,{once:true})});
   tabMoves=[];dirKey=null;
   if(fine&&!reduce)$$(".btn.primary").forEach(magnet);
   /* light that follows the pointer: headline, medallion, ambient pool */
