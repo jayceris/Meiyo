@@ -84,6 +84,10 @@
   function initPage(){
   /* game art: fade each photo in once it has really loaded */
   $$(".game .art img").forEach(i=>{const d=()=>i.classList.add("ld");i.complete&&i.naturalWidth?d():i.addEventListener("load",d,{once:true})});
+  /* game cards: photo drifts a few pixels against the pointer */
+  if(!reduce&&matchMedia("(hover:hover)").matches)$$(".game").forEach(g=>{const im=$(".art img",g);if(!im)return;
+    g.addEventListener("pointermove",e=>{const r=g.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;im.style.setProperty("--px",(-x*12).toFixed(1)+"px");im.style.setProperty("--py",(-y*12).toFixed(1)+"px")});
+    g.addEventListener("pointerleave",()=>{im.style.setProperty("--px","0px");im.style.setProperty("--py","0px")})});
   tabMoves=[];dirKey=null;
   if(fine&&!reduce)$$(".btn.primary").forEach(magnet);
   /* light that follows the pointer: headline, medallion, ambient pool */
