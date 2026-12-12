@@ -284,7 +284,7 @@
     const d=new DOMParser().parseFromString(html,"text/html");
     document.documentElement.classList.add("soft","seen");
     const tag=$('script[src*="site.js"]');
-    [...document.body.children].forEach(n=>{if(!n.matches(".progress,.nav-shell")&&n.tagName!=="SCRIPT")n.remove()});
+    [...document.body.children].forEach(n=>{if(!n.matches(".progress,.nav-shell,.pg-ghost,.wh-streak")&&n.tagName!=="SCRIPT")n.remove()});
     [...d.body.children].forEach(n=>{
       if(n.matches(".progress,.nav-shell,.splash")||n.tagName==="SCRIPT")return;
       const c=document.importNode(n,true);
@@ -303,7 +303,7 @@
   /* page whoosh: the old page slides away and the new one sweeps in out of a blur. Set WHOOSH to false to switch it off. */
   const WHOOSH=true,ORDER=[...PAGES];let whEnd=null;
   const wrapPage=()=>{
-    const kids=[...document.body.children].filter(n=>!n.matches(".progress,.nav-shell,.splash")&&n.tagName!=="SCRIPT");
+    const kids=[...document.body.children].filter(n=>!n.matches(".progress,.nav-shell,.splash,.pg-ghost,.wh-streak")&&n.tagName!=="SCRIPT");
     const w=document.createElement("div");w.className="pg-wrap";document.body.insertBefore(w,kids[0]);kids.forEach(k=>w.appendChild(k));return w;
   };
   const unwrapPage=w=>{while(w.firstChild)document.body.insertBefore(w.firstChild,w);w.remove()};
@@ -312,16 +312,24 @@
     const dir=ORDER.indexOf(norm(u))>ORDER.indexOf(curPath)?1:-1;
     const streak=document.createElement("div");streak.className="wh-streak"+(dir>0?" r":"");document.body.appendChild(streak);
     const out=wrapPage();out.style.setProperty("--wd",dir);out.classList.add("wh-out");
-    let inn=null,done=false,t1,t2;
-    const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);whEnd=null;if(inn)unwrapPage(inn);streak.remove()};
+    let inn=null,arrived=false,done=false,t1,t2;
+    const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);whEnd=null;
+      if(inn)unwrapPage(inn);
+      if(arrived)out.remove();else unwrapPage(out);
+      streak.remove()};
     whEnd=end;
     const arrive=()=>{
-      if(done)return;clearTimeout(t1);
+      if(done||arrived)return;arrived=true;
+      /* freeze the old page where it is as a see-through ghost, so it keeps fading while the new page arrives */
+      const y=scrollY,h0=out.offsetHeight;
+      out.style.cssText="position:fixed;top:"+(-y)+"px;left:0;right:0;z-index:30;pointer-events:none;clip-path:inset("+y+"px 0 "+Math.max(0,h0-y-innerHeight)+"px 0)";
+      out.classList.add("pg-ghost");
+      out.addEventListener("animationend",()=>out.remove(),{once:true});
       swapTo(h,u);
       inn=wrapPage();inn.style.setProperty("--wd",dir);inn.classList.add("wh-in");
-      inn.addEventListener("animationend",end,{once:true});t2=setTimeout(end,1100);
+      inn.addEventListener("animationend",end,{once:true});
     };
-    out.addEventListener("animationend",arrive,{once:true});t1=setTimeout(arrive,500);
+    t1=setTimeout(arrive,140);t2=setTimeout(end,1400);
   };
   const go=(u,push)=>{
     const p=norm(u);
