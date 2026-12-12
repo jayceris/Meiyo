@@ -164,7 +164,8 @@
     if(reduce||!("IntersectionObserver" in window)){el.textContent=to+suffix;return}
     const io=new IntersectionObserver(es=>es.forEach(en=>{
       if(!en.isIntersecting)return;io.disconnect();
-      const t0=performance.now();
+      const wait=document.documentElement.classList.contains("soft")?650:0;
+      const t0=performance.now()+wait;
       const step=t=>{const k=clamp((t-t0)/1500,0,1),e=1-Math.pow(1-k,4);el.textContent=Math.round(to*e)+suffix;if(k<1)requestAnimationFrame(step)};
       requestAnimationFrame(step);
     }));
@@ -307,35 +308,38 @@
     const w=document.createElement("div");w.className="pg-wrap";document.body.insertBefore(w,kids[0]);kids.forEach(k=>w.appendChild(k));return w;
   };
   const unwrapPage=w=>{while(w.firstChild)document.body.insertBefore(w.firstChild,w);w.remove()};
-  const whoosh=(h,u)=>{
+  const whoosh=(hp,u)=>{
     if(whEnd)whEnd();
     const dir=ORDER.indexOf(norm(u))>ORDER.indexOf(curPath)?1:-1;
     const streak=document.createElement("div");streak.className="wh-streak"+(dir>0?" r":"");document.body.appendChild(streak);
     const out=wrapPage();out.style.setProperty("--wd",dir);out.classList.add("wh-out");
-    let inn=null,arrived=false,done=false,t1,t2;
+    let inn=null,arrived=false,done=false,ready=false,html=null,t1,t2;
     const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);whEnd=null;
       if(inn)unwrapPage(inn);
       if(arrived)out.remove();else unwrapPage(out);
       streak.remove()};
     whEnd=end;
     const arrive=()=>{
-      if(done||arrived)return;arrived=true;
+      if(done||arrived||!ready||html===null)return;arrived=true;t2=setTimeout(end,1400);
       /* freeze the old page where it is as a see-through ghost, so it keeps fading while the new page arrives */
       const y=scrollY,h0=out.offsetHeight;
       out.style.cssText="position:fixed;top:"+(-y)+"px;left:0;right:0;z-index:30;pointer-events:none;clip-path:inset("+y+"px 0 "+Math.max(0,h0-y-innerHeight)+"px 0)";
       out.style.setProperty("--wd",dir);out.classList.add("pg-ghost");
       out.addEventListener("animationend",()=>out.remove(),{once:true});
-      swapTo(h,u);
+      swapTo(html,u);
       inn=wrapPage();inn.style.setProperty("--wd",dir);inn.classList.add("wh-in");
       inn.addEventListener("animationend",end,{once:true});
     };
-    t1=setTimeout(arrive,140);t2=setTimeout(end,1400);
+    /* the old page starts leaving at once; the new one arrives when it has loaded (first visits no longer wait before anything moves) */
+    t1=setTimeout(()=>{ready=true;arrive()},140);
+    hp.then(h=>{html=h;arrive()},()=>{end();location.href=u.href});
   };
   const go=(u,push)=>{
     const p=norm(u);
+    if(WHOOSH&&!reduce&&!u.hash){if(push)history.pushState(null,"",p+u.search+u.hash);whoosh(get(p),u);return}
     get(p).then(h=>{
       if(push)history.pushState(null,"",p+u.search+u.hash);
-      if(WHOOSH&&!reduce&&!u.hash)whoosh(h,u);else{if(whEnd)whEnd();swapTo(h,u)}
+      if(whEnd)whEnd();swapTo(h,u)
     }).catch(()=>{location.href=u.href});
   };
   document.addEventListener("click",e=>{
@@ -349,7 +353,9 @@
   addEventListener("popstate",()=>{const p=norm(location);if(!p)return;if(p===curPath&&location.hash)return;go(new URL(location.href),false)});
   const warm=e=>{const a=e.target.closest&&e.target.closest("a[href]");if(!a)return;const u=new URL(a.href,location.href);const p=u.origin===location.origin&&norm(u);if(p&&p!==curPath)get(p).catch(()=>{})};
   document.addEventListener("pointerover",warm,{passive:true});document.addEventListener("touchstart",warm,{passive:true});
-  (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>PAGES.forEach(p=>{if(p!==curPath)get(p).catch(()=>{})}));
+  /* fetch every page and the team avatar right away so the first visit to a tab is as quick as the second */
+  PAGES.forEach(p=>{if(p!==curPath)get(p).catch(()=>{})});
+  {const a=new Image();a.decoding="async";a.src="/assets/jay.webp";if(a.decode)a.decode().catch(()=>{})}
 
   onScroll();
 })();
