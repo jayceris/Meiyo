@@ -693,3 +693,10 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .links .pill{transition:transform .36s cubic-bezier(.3,.9,.25,1),width .36s cubic-bezier(.3,.9,.25,1),opacity .2s}
 .links a{transition:color .22s}
 .links a .ico{transition:opacity .22s,transform .3s var(--ease)}
+
+/* phone nav: every tab is the same width, so the pill only slides and never changes size */
+@media(max-width:680px){
+  .links a{width:58px;min-width:0;padding:0;overflow:hidden;white-space:nowrap;font-size:.6rem}
+  .links .pill{transition:transform .36s cubic-bezier(.3,.9,.25,1),opacity .2s}
+}
+@media(max-width:350px){.links a{width:53px;font-size:.56rem;letter-spacing:-.01em}}
