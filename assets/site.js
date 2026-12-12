@@ -29,7 +29,7 @@
       if(instant){pill.offsetWidth;pill.style.transition=""}
     };
     let cur=$("a[aria-current=page]",links);
-    $$("a",links).forEach(a=>{a.addEventListener("mouseenter",()=>place(a));a.addEventListener("focus",()=>place(a))});
+    if(fine)$$("a",links).forEach(a=>{a.addEventListener("mouseenter",()=>place(a));a.addEventListener("focus",()=>place(a))});
     links.addEventListener("mouseleave",()=>place(cur));
     links.addEventListener("focusout",()=>place(cur));
     let hold=false;
@@ -338,6 +338,7 @@
   };
   const go=(u,push)=>{
     const p=norm(u);
+    if(navTo&&p&&p!==curPath)navTo(p); /* highlight and label switch the instant you tap, not after the page has loaded */
     if(WHOOSH&&!reduce&&!u.hash){if(push)history.pushState(null,"",p+u.search+u.hash);whoosh(get(p),u);return}
     get(p).then(h=>{
       if(push)history.pushState(null,"",p+u.search+u.hash);
