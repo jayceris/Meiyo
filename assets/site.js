@@ -323,7 +323,7 @@
       /* freeze the old page where it is as a see-through ghost, so it keeps fading while the new page arrives */
       const y=scrollY,h0=out.offsetHeight;
       out.style.cssText="position:fixed;top:"+(-y)+"px;left:0;right:0;z-index:30;pointer-events:none;clip-path:inset("+y+"px 0 "+Math.max(0,h0-y-innerHeight)+"px 0)";
-      out.classList.add("pg-ghost");
+      out.style.setProperty("--wd",dir);out.classList.add("pg-ghost");
       out.addEventListener("animationend",()=>out.remove(),{once:true});
       swapTo(h,u);
       inn=wrapPage();inn.style.setProperty("--wd",dir);inn.classList.add("wh-in");
