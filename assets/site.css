@@ -640,3 +640,28 @@ body:after{mix-blend-mode:normal;opacity:.03}
 @keyframes whStreak{to{transform:translateX(290%) skewX(-18deg)}}
 @keyframes whStreakR{to{transform:translateX(-290%) skewX(-18deg)}}
 @media(prefers-reduced-motion:reduce){.wh-out,.wh-in{animation:none}.wh-streak{display:none}}
+
+/* phone only: compact feature and command cards */
+@media(max-width:680px){
+  .feats,.cmds-grid{gap:10px}
+  .feat{padding:16px 16px 15px;min-height:0;gap:8px;border-radius:18px}
+  .feat .top{gap:8px}
+  .feat .ic{width:36px;height:36px;border-radius:11px;font-size:17px}
+  .feat h3{margin:2px 0 0;font-size:1.06rem}
+  .feat p{font-size:.84rem;line-height:1.5}
+  .feat .badge{padding:3px 9px;font-size:.7rem}
+  .cmds{gap:6px;padding-top:2px}
+  .cmds a,.cmds code{padding:3px 8px;font-size:.72rem}
+  .cmd{padding:14px 15px 13px;gap:8px;border-radius:16px}
+  .cmd h3{font-size:1rem}
+  .copy{width:28px;height:28px;margin:-3px -4px 0 0}
+  .cmd p{font-size:.84rem;line-height:1.45}
+  .badges{gap:5px}
+  .badges .badge{padding:2px 9px;font-size:.68rem}
+  .cmd .lbl{display:none}
+  .cmd div:has(>.args){display:none} /* the usage line already shows required <x> and optional [x] */
+  .args{gap:5px}
+  .args span{padding:2px 8px;font-size:.7rem}
+  .usage{padding:7px 10px;font-size:.72rem;border-radius:9px}
+  .cmd details li{padding:6px 9px;font-size:.78rem}
+}
