@@ -671,14 +671,20 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .game .go{top:22px;right:22px;width:42px;height:42px}
 @media(max-width:680px){.game{min-height:240px;padding:22px}.game .go{top:16px;right:16px;width:38px;height:38px}.game h3{font-size:2.3rem}}
 
-/* phone nav: small bar, icons only (labels stay for screen readers), Join keeps its word */
+/* phone nav: compact bar, each tab is a small icon over its name; the M mark is left out here */
 @media(max-width:680px){
-  .nav{padding:4px 4px 4px 10px;gap:2px;max-width:calc(100vw - 20px)}
-  .brand{margin-right:4px}
+  .nav{padding:4px;gap:2px;max-width:calc(100vw - 16px)}
+  .brand{display:none}
   .links{gap:0}
-  .links a{width:42px;height:40px;padding:0;justify-content:center;gap:0;font-size:0;line-height:0}
-  .links a .ico{display:block;width:19px;height:19px;font-size:19px;opacity:.75}
+  .links a{flex-direction:column;justify-content:center;gap:4px;min-width:46px;height:46px;padding:0 7px;border-radius:16px;font-size:.64rem;font-weight:600;line-height:1;letter-spacing:.005em}
+  .links a .ico{display:block;width:17px;height:17px;font-size:17px;opacity:.75}
   .links a[aria-current=page] .ico{opacity:1}
-  .nav-join{padding:0 14px;height:40px;margin-left:2px;font-size:.8rem;gap:6px}
-  .nav-join .ico{display:block;width:15px;height:15px;font-size:15px}
+  .links .pill{border-radius:16px}
+  .nav-join{padding:0 13px;height:46px;margin-left:2px;font-size:.74rem;gap:5px}
+  .nav-join .ico{display:block;width:14px;height:14px;font-size:14px}
+}
+@media(max-width:350px){
+  .links a{min-width:40px;padding:0 4px;font-size:.6rem}
+  .nav-join{padding:0 10px;font-size:.7rem}
+  .nav-join .ico{display:none}
 }
