@@ -665,3 +665,8 @@ body:after{mix-blend-mode:normal;opacity:.03}
   .usage{padding:7px 10px;font-size:.72rem;border-radius:9px}
   .cmd details li{padding:6px 9px;font-size:.78rem}
 }
+
+/* shorter game cards */
+.game{min-height:320px;padding:30px}
+.game .go{top:22px;right:22px;width:42px;height:42px}
+@media(max-width:680px){.game{min-height:240px;padding:22px}.game .go{top:16px;right:16px;width:38px;height:38px}.game h3{font-size:2.3rem}}
