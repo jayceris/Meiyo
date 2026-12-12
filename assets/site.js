@@ -310,7 +310,7 @@
   const whoosh=(h,u)=>{
     if(whEnd)whEnd();
     const dir=ORDER.indexOf(norm(u))>ORDER.indexOf(curPath)?1:-1;
-    const streak=document.createElement("div");streak.className="wh-streak"+(dir<0?" r":"");document.body.appendChild(streak);
+    const streak=document.createElement("div");streak.className="wh-streak"+(dir>0?" r":"");document.body.appendChild(streak);
     const out=wrapPage();out.style.setProperty("--wd",dir);out.classList.add("wh-out");
     let inn=null,done=false,t1,t2;
     const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);whEnd=null;if(inn)unwrapPage(inn);streak.remove()};
