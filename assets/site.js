@@ -310,6 +310,8 @@
   const unwrapPage=w=>{while(w.firstChild)document.body.insertBefore(w.firstChild,w);w.remove()};
   const whoosh=(hp,u)=>{
     if(whEnd)whEnd();
+    /* mark the page as already shown BEFORE wrapping it: moving nodes into the wrapper would otherwise restart the opening animations and blank the page */
+    document.documentElement.classList.add("soft","seen");
     const dir=ORDER.indexOf(norm(u))>ORDER.indexOf(curPath)?1:-1;
     const streak=document.createElement("div");streak.className="wh-streak"+(dir>0?" r":"");document.body.appendChild(streak);
     const out=wrapPage();out.style.setProperty("--wd",dir);out.classList.add("wh-out");
