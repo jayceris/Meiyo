@@ -688,3 +688,8 @@ body:after{mix-blend-mode:normal;opacity:.03}
   .nav-join{padding:0 10px;font-size:.7rem}
   .nav-join .ico{display:none}
 }
+
+/* nav highlight: the pill and the label colours move together */
+.links .pill{transition:transform .36s cubic-bezier(.3,.9,.25,1),width .36s cubic-bezier(.3,.9,.25,1),opacity .2s}
+.links a{transition:color .22s}
+.links a .ico{transition:opacity .22s,transform .3s var(--ease)}
