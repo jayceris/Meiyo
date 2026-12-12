@@ -627,9 +627,10 @@ body:after{mix-blend-mode:normal;opacity:.03}
 
 /* page whoosh (see WHOOSH in site.js; delete this block to remove it) */
 .wh-out,.wh-in{--tr:min(14px,3.4vw)}
-.wh-out{animation:whOut .26s cubic-bezier(.4,0,.6,1) both;will-change:transform,opacity}
+.wh-out{animation:whOut .46s cubic-bezier(.45,.05,.35,1) both;will-change:opacity}
 .wh-in{max-height:100vh;overflow:hidden;animation:whIn .5s cubic-bezier(.22,.8,.3,1) both;will-change:transform,opacity,filter}
 @keyframes whOut{to{opacity:0;transform:translate3d(calc(var(--wd) * var(--tr) * -1),0,0)}}
+.pg-ghost{background:transparent}
 @keyframes whIn{0%{opacity:0;transform:translate3d(calc(var(--wd) * var(--tr)),0,0);filter:blur(9px)}35%{opacity:.7;filter:blur(5px)}65%{opacity:1;filter:blur(1.5px)}100%{opacity:1;transform:none;filter:blur(0)}}
 .wh-streak{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
 .wh-streak:before{content:"";position:absolute;top:-10%;bottom:-10%;left:-60%;width:60%;
