@@ -300,9 +300,35 @@
     root.style.scrollBehavior="";
     words=[];sc=null;initPage();onScroll();
   };
+  /* page whoosh: the old page slides away and the new one sweeps in out of a blur. Set WHOOSH to false to switch it off. */
+  const WHOOSH=true,ORDER=[...PAGES];let whEnd=null;
+  const wrapPage=()=>{
+    const kids=[...document.body.children].filter(n=>!n.matches(".progress,.nav-shell,.splash")&&n.tagName!=="SCRIPT");
+    const w=document.createElement("div");w.className="pg-wrap";document.body.insertBefore(w,kids[0]);kids.forEach(k=>w.appendChild(k));return w;
+  };
+  const unwrapPage=w=>{while(w.firstChild)document.body.insertBefore(w.firstChild,w);w.remove()};
+  const whoosh=(h,u)=>{
+    if(whEnd)whEnd();
+    const dir=ORDER.indexOf(norm(u))>ORDER.indexOf(curPath)?1:-1;
+    const streak=document.createElement("div");streak.className="wh-streak"+(dir<0?" r":"");document.body.appendChild(streak);
+    const out=wrapPage();out.style.setProperty("--wd",dir);out.classList.add("wh-out");
+    let inn=null,done=false,t1,t2;
+    const end=()=>{if(done)return;done=true;clearTimeout(t1);clearTimeout(t2);whEnd=null;if(inn)unwrapPage(inn);streak.remove()};
+    whEnd=end;
+    const arrive=()=>{
+      if(done)return;clearTimeout(t1);
+      swapTo(h,u);
+      inn=wrapPage();inn.style.setProperty("--wd",dir);inn.classList.add("wh-in");
+      inn.addEventListener("animationend",end,{once:true});t2=setTimeout(end,1100);
+    };
+    out.addEventListener("animationend",arrive,{once:true});t1=setTimeout(arrive,500);
+  };
   const go=(u,push)=>{
     const p=norm(u);
-    get(p).then(h=>{if(push)history.pushState(null,"",p+u.search+u.hash);swapTo(h,u)}).catch(()=>{location.href=u.href});
+    get(p).then(h=>{
+      if(push)history.pushState(null,"",p+u.search+u.hash);
+      if(WHOOSH&&!reduce&&!u.hash)whoosh(h,u);else{if(whEnd)whEnd();swapTo(h,u)}
+    }).catch(()=>{location.href=u.href});
   };
   document.addEventListener("click",e=>{
     if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
