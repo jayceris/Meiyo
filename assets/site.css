@@ -670,3 +670,15 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .game{min-height:320px;padding:30px}
 .game .go{top:22px;right:22px;width:42px;height:42px}
 @media(max-width:680px){.game{min-height:240px;padding:22px}.game .go{top:16px;right:16px;width:38px;height:38px}.game h3{font-size:2.3rem}}
+
+/* phone nav: small bar, icons only (labels stay for screen readers), Join keeps its word */
+@media(max-width:680px){
+  .nav{padding:4px 4px 4px 10px;gap:2px;max-width:calc(100vw - 20px)}
+  .brand{margin-right:4px}
+  .links{gap:0}
+  .links a{width:42px;height:40px;padding:0;justify-content:center;gap:0;font-size:0;line-height:0}
+  .links a .ico{display:block;width:19px;height:19px;font-size:19px;opacity:.75}
+  .links a[aria-current=page] .ico{opacity:1}
+  .nav-join{padding:0 14px;height:40px;margin-left:2px;font-size:.8rem;gap:6px}
+  .nav-join .ico{display:block;width:15px;height:15px;font-size:15px}
+}
