@@ -745,3 +745,37 @@ body:after{mix-blend-mode:normal;opacity:.03}
 @keyframes goRing{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.6)}}
 @media(max-width:680px){.game .go{top:14px;right:14px;width:42px;height:42px}}
 @media(prefers-reduced-motion:reduce){.game .go,.game .go img{transition:none}.game:active .go:after,.game.pressed .go:after{animation:none}}
+
+/* team card in the reference's layout: soft banner, big avatar with an idle badge, name, handle, divider, bio */
+.team-split{grid-template-columns:minmax(0,1fr) 480px}
+.member.compact{max-width:480px;border-radius:30px;overflow:hidden}
+.member.compact .mb{height:150px;border-bottom:0;background:radial-gradient(360px 180px at 20% 0,#e6d2d71c,transparent 70%),linear-gradient(180deg,#1b161f 0%,#141118 62%,#121016 100%)}
+.member.compact .mb:after{opacity:.5}
+.member.compact .mbody{padding:0 32px 30px}
+.member .mavw{position:relative;width:120px;height:120px;margin-top:-62px;z-index:1}
+.member .mavw .mav{width:120px;height:120px;margin:0;box-shadow:0 0 0 6px var(--panel),0 0 0 7px var(--line2),0 18px 36px -14px #000}
+.member .mstat{position:absolute;right:2px;bottom:2px;width:34px;height:34px;border-radius:50%;background:var(--panel);display:grid;place-items:center;box-shadow:0 0 0 4px var(--panel)}
+.member .mstat svg{width:24px;height:24px;display:block}
+.member.compact .mname{margin-top:18px}
+.member.compact .mname h2{font-size:1.9rem;letter-spacing:-.05em}
+.member.compact .mhandle{margin:3px 0 0;font-size:1rem;color:var(--muted)}
+.member .mdv{height:1px;background:var(--line);margin:24px 0 20px}
+.member .mbio2{margin:0;color:var(--soft);font-size:1.02rem}
+.member .msince{margin:8px 0 0;color:var(--faint);font-size:.88rem}
+.member.compact .mdisc{top:18px;right:18px}
+@media(max-width:980px){.team-split{grid-template-columns:1fr}.team-split .member{max-width:480px}}
+@media(max-width:680px){
+  .member.compact .mb{height:118px}
+  .member.compact .mbody{padding:0 22px 24px}
+  .member .mavw,.member .mavw .mav{width:98px;height:98px}
+  .member .mavw{margin-top:-50px}
+  .member .mstat{width:30px;height:30px;right:0;bottom:0}
+  .member .mstat svg{width:21px;height:21px}
+  .member.compact .mname h2{font-size:1.65rem}
+}
+.member .mavw .mav{position:relative;z-index:1}
+.member .mstat{z-index:3;right:-2px;bottom:-2px}
+@media(max-width:680px){.member .mstat{right:-3px;bottom:-3px}}
+.member .mstat{width:32px;height:32px;box-shadow:0 0 0 3px var(--panel)}
+.member .mstat svg{width:26px;height:26px}
+@media(max-width:680px){.member .mstat{width:28px;height:28px}.member .mstat svg{width:22px;height:22px}}
