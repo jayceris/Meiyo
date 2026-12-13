@@ -669,7 +669,7 @@ body:after{mix-blend-mode:normal;opacity:.03}
 /* shorter game cards */
 .game{min-height:320px;padding:30px}
 .game .go{top:22px;right:22px;width:42px;height:42px}
-@media(max-width:680px){.game{min-height:240px;padding:22px}.game .go{top:16px;right:16px;width:38px;height:38px}.game h3{font-size:2.3rem}}
+@media(max-width:680px){.game{min-height:300px;padding:22px}.game .go{top:16px;right:16px;width:38px;height:38px}.game h3{font-size:2.3rem}}
 
 /* phone nav: compact bar, each tab is a small icon over its name; the M mark is left out here */
 @media(max-width:680px){
@@ -710,3 +710,6 @@ body:after{mix-blend-mode:normal;opacity:.03}
 @media(max-width:350px){.links a{font-size:.56rem}}
 @media(max-width:380px){.links a{font-size:.58rem}}
 @media(max-width:350px){.links a{font-size:.53rem}}
+
+/* game cards: the photos now sit above the text, so the fade only needs to cover the lower part */
+.game:before{background:linear-gradient(180deg,#0b0a0d00 42%,#0b0a0d8a 66%,#0b0a0de6 100%)!important}

@@ -92,8 +92,13 @@
       if(!cv){cv=document.createElement("canvas");art.appendChild(cv)}
       cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr);
       const ctx=cv.getContext("2d");if(!ctx)return;
-      const k=Math.max(cv.width/im.naturalWidth,cv.height/im.naturalHeight),dw=im.naturalWidth*k,dh=im.naturalHeight*k;
-      ctx.drawImage(im,(cv.width-dw)/2,(cv.height-dh)/2,dw,dh);
+      /* keep the photo's logo above the title: zoom in anchored to the bottom edge until the logo clears the text */
+      const k0=Math.max(cv.width/im.naturalWidth,cv.height/im.naturalHeight);
+      const f=parseFloat(art.dataset.f)||0,h3=art.parentNode.querySelector("h3");
+      let z=1;if(f&&h3){const room=(h3.offsetTop-10)*dpr,drop=(1-f)*im.naturalHeight*k0;z=Math.min(innerWidth<=680?1.4:1.3,Math.max(1,(cv.height-room)/drop))}
+      const k=k0*z,dw=im.naturalWidth*k,dh=im.naturalHeight*k;
+      const xf=innerWidth<=680&&art.dataset.x?parseFloat(art.dataset.x):.5; /* narrow phones: slide the crop so the logo stays whole */
+      ctx.drawImage(im,(cv.width-dw)*xf,f?cv.height-dh:(cv.height-dh)/2,dw,dh);
       art.classList.add("painted");lastW=w;window.__art=null;
     };
     const go=()=>{im.decode?im.decode().then(paint,paint):paint()};
