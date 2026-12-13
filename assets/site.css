@@ -713,3 +713,8 @@ body:after{mix-blend-mode:normal;opacity:.03}
 
 /* game cards: the photos now sit above the text, so the fade only needs to cover the lower part */
 .game:before{background:linear-gradient(180deg,#0b0a0d00 42%,#0b0a0d8a 66%,#0b0a0de6 100%)!important}
+
+/* game names are the official wordmarks, same height as the text they replace (cap height of the old title) */
+.game h3{display:flex;align-items:flex-end;margin:0 0 12px;line-height:0;text-shadow:none}
+.game h3 .gname{display:block;width:auto;height:calc(clamp(2.5rem,4.6vw,3.8rem) * .72);max-width:100%;object-fit:contain;object-position:left bottom}
+@media(max-width:680px){.game h3 .gname{height:calc(2.3rem * .72)}}
