@@ -2,6 +2,12 @@
 (()=>{
   const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+  /* press feedback on the game cards (works the same for touch, pen and mouse) */
+  if(!window.__press){window.__press=1;let pr=null;
+    const up=()=>{if(pr){pr.classList.remove("pressed");pr=null}};
+    document.addEventListener("pointerdown",e=>{const g=e.target.closest&&e.target.closest(".game");if(g){up();pr=g;g.classList.add("pressed")}},{passive:true});
+    ["pointerup","pointercancel","dragend"].forEach(t=>document.addEventListener(t,()=>setTimeout(up,140),{passive:true}));
+    addEventListener("scroll",up,{passive:true});}
   const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
   const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
   const fmt=n=>Number(n).toLocaleString("en-US");
