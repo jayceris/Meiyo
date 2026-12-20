@@ -782,3 +782,8 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .member .mstat img{width:100%;height:100%;display:block;object-fit:contain;padding:5px}
 .member .mstat svg{display:none}
 .member .mstat img{padding:2px}
+
+/* 404 page */
+.nf .cmd-hero{text-align:left}
+.nf-actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:680px){.nf-actions .btn{flex:1 1 100%;justify-content:center}}
