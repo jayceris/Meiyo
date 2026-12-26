@@ -87,7 +87,43 @@
     words.forEach((w,i)=>w.classList.toggle("on",i<n));
   }
 
+  /* Live Discord profile on the team card. Reads a private backend that only ever returns avatar, name, banner and status.
+     Stays off until PROFILE_URL is set; if the backend is down or stale the card keeps its built-in content. */
+  const PROFILE_URL="";
+  let pfTimer=0;
+  const PF_SVG={
+    online:'<svg class="sv" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="#23a55a"/></svg>',
+    dnd:'<svg class="sv" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="#f23f43"/><rect x="5" y="8.4" width="10" height="3.2" rx="1.6" fill="#0b0a0d"/></svg>',
+    offline:'<svg class="sv" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="#80848e"/><circle cx="10" cy="10" r="3.6" fill="#0b0a0d"/></svg>'
+  };
+  const PF_LABEL={online:"Online",idle:"Idle",dnd:"Do not disturb",offline:"Offline"};
+  const initProfile=()=>{
+    clearInterval(pfTimer);pfTimer=0;
+    const card=$(".member");if(!card||!PROFILE_URL)return;
+    const stat=$(".mstat",card),idleHTML=stat?stat.innerHTML:"";
+    const img=(url,ok)=>{const i=new Image();i.onload=()=>ok(url);i.src=url};
+    const apply=d=>{
+      if(stat&&PF_LABEL[d.status]){stat.setAttribute("aria-label",PF_LABEL[d.status]);stat.innerHTML=d.status==="idle"?idleHTML:PF_SVG[d.status]}
+      const av=$(".mav img",card);
+      if(av&&d.avatarUrl&&av.getAttribute("src")!==d.avatarUrl)img(d.avatarUrl,u=>{av.src=u});
+      const nm=$(".mname h2",card);if(nm&&d.displayName)nm.textContent=d.displayName;
+      const hd=$(".mhandle",card);if(hd&&d.username)hd.textContent=d.username;
+      const cs=$(".mcs",card);if(cs){cs.textContent=d.customStatus||"";cs.hidden=!d.customStatus}
+      const mb=$(".mb",card);
+      if(mb){
+        if(d.bannerUrl)img(d.bannerUrl,u=>{mb.style.background="url("+u+") center/cover no-repeat"});
+        else if(d.accent)mb.style.background="linear-gradient(180deg,"+d.accent+" 0%,#121016 100%)";
+      }
+    };
+    const load=()=>{
+      if(document.hidden)return;
+      fetch(PROFILE_URL.replace(/\/+$/,"")+"/profile").then(r=>r.ok?r.json():null).then(d=>{if(d&&d.updatedAt&&Date.now()-d.updatedAt<15*60*1000)apply(d)}).catch(()=>{});
+    };
+    load();pfTimer=setInterval(load,60000);
+  };
+
   function initPage(){
+  initProfile();
   /* game photos: paint each once into a small canvas sized to its card, then drop the big decoded image.
      Scrolling then only moves a ready bitmap, so nothing re-decodes or re-rasterises */
   $$(".game .art").forEach(art=>{

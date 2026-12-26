@@ -787,3 +787,9 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .nf .cmd-hero{text-align:left}
 .nf-actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
 @media(max-width:680px){.nf-actions .btn{flex:1 1 100%;justify-content:center}}
+
+/* live Discord profile: custom status line and status badges */
+.member .mcs{margin:10px 0 0;color:var(--soft);font-size:.92rem;line-height:1.4}
+.member .mcs[hidden]{display:none}
+.member .mstat svg.sv{display:block;width:20px;height:20px}
+@media(max-width:680px){.member .mstat svg.sv{width:18px;height:18px}}
