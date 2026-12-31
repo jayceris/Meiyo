@@ -54,9 +54,10 @@
     }else settle();
     navTo=path=>{
       $$("a",links).forEach(a=>{const h=a.getAttribute("href");if(h===path)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+      const bd=$(".nav .brand");if(bd){if(path==="/")bd.setAttribute("aria-current","page");else bd.removeAttribute("aria-current")}
       cur=$("a[aria-current=page]",links);hold=false;place(cur);
     };
-    try{if(cur)sessionStorage.setItem("meiyo-pill",JSON.stringify({x:cur.offsetLeft,w:cur.offsetWidth}))}catch(e){}
+    try{sessionStorage.setItem("meiyo-pill",JSON.stringify(cur?{x:cur.offsetLeft,w:cur.offsetWidth}:null))}catch(e){}
   }
 
   /* cursor-lit cards */
@@ -320,7 +321,7 @@
   });
 
   /* soft navigation: the nav stays alive, only the page swaps, and the pill glides */
-  const PAGES=new Set(["/","/bot/","/commands/","/team/","/terms/","/privacy/"]);
+  const PAGES=new Set(["/","/bot/","/pricing/","/commands/","/team/","/terms/","/privacy/"]);
   const norm=u=>{let p=u.pathname;if(!/\.[a-z0-9]+$/i.test(p)&&!p.endsWith("/"))p+="/";return PAGES.has(p)?p:null};
   curPath=norm(location);
   const cache=new Map();

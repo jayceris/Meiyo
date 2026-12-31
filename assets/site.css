@@ -793,3 +793,77 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .member .mcs[hidden]{display:none}
 .member .mstat svg.sv{display:block;width:20px;height:20px}
 @media(max-width:680px){.member .mstat svg.sv{width:18px;height:18px}}
+
+/* ---------- nav: Community lives in the Meiyo pill, Pricing sits beside Bot ---------- */
+.nav .brand .ico{display:none}
+@media(min-width:681px){
+  .nav{padding-left:6px}
+  .nav .brand{padding:8px 15px 8px 13px;margin:0 2px 0 0;border-radius:999px;color:var(--ink);transition:background .3s,box-shadow .3s}
+  .nav .brand[aria-current=page]{background:linear-gradient(180deg,#ffffff16,#ffffff08);box-shadow:inset 0 1px 0 #ffffff14,0 0 0 1px var(--line)}
+}
+@media(max-width:680px){
+  .nav{--tw:clamp(46px,calc((100vw - 101px) / 5),66px)}
+  .nav .brand{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:var(--tw);height:46px;margin:0;padding:0;border-radius:16px;
+    font:600 .64rem/1 var(--body);letter-spacing:.005em;color:var(--muted);overflow:hidden;white-space:nowrap;transition:background .3s,color .22s,box-shadow .3s}
+  .nav .brand i{display:none}
+  .nav .brand .ico{display:block;width:17px;height:17px;font-size:17px;opacity:.75;transition:opacity .22s}
+  .nav .brand span{display:block}
+  .nav .brand[aria-current=page]{color:var(--ink);background:linear-gradient(180deg,#ffffff16,#ffffff08);box-shadow:inset 0 1px 0 #ffffff14,0 0 0 1px var(--line)}
+  .nav .brand[aria-current=page] .ico{opacity:1;color:var(--rose)}
+  .links a{width:var(--tw)}
+}
+@media(max-width:380px){.links a,.nav .brand{font-size:.58rem}}
+@media(max-width:350px){.nav{--tw:clamp(40px,calc((100vw - 72px) / 5),66px)}.links a,.nav .brand{font-size:.53rem}}
+
+/* ---------- pricing ---------- */
+.pricing{padding-bottom:96px}
+.pricing .cmd-hero{padding-bottom:6px}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px;align-items:stretch}
+@media(max-width:1100px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.tiers{grid-template-columns:1fr;gap:14px}}
+.tier{display:flex;flex-direction:column;min-width:0;padding:26px 24px 24px}
+.tier .t-top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:30px}
+.t-name{margin:0;font:800 .95rem var(--display);letter-spacing:.1em;color:var(--soft)}
+.t-badge{padding:5px 12px;border-radius:999px;font:600 .74rem var(--body);white-space:nowrap}
+.t-price{margin:24px 0 0;display:flex;align-items:baseline;gap:6px}
+.t-amt{font:800 clamp(2.6rem,3.4vw,3.2rem)/1 var(--display);letter-spacing:-.06em;color:var(--ink)}
+.t-per{color:var(--muted);font-size:.95rem}
+.t-bill{margin:8px 0 0;color:var(--faint);font-size:.84rem}
+.t-list{list-style:none;margin:24px 0 0;padding:6px 0 0;border-top:1px solid var(--line)}
+.t-list li{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.t-list li:last-child{border-bottom:0}
+.t-list b{font:700 .98rem var(--display);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.t-list span{color:var(--muted)}
+/* MID: the recommended plan */
+.tier.rec{background:linear-gradient(168deg,#241c22,#161217) padding-box,linear-gradient(170deg,#e6d2d7cc,#c99ba844 55%,#c99ba81a) border-box;box-shadow:var(--shadow),0 34px 80px -40px #c99ba899}
+.tier.rec .t-name{color:var(--ink)}
+.tier.rec .t-badge{background:linear-gradient(180deg,#f3e4e8,var(--rose));color:#1a1418}
+/* HIGH: the premium plan */
+.tier.high{background:linear-gradient(168deg,#1b1519,#100e12) padding-box,linear-gradient(170deg,#e9d5c8aa,#c99ba833 45%,#ffffff14) border-box}
+.tier.high .t-name{color:#ecdcd2}
+.tier.high .t-amt{color:#f4e8e0}
+.tier.high .t-badge{color:#ecdcd2;box-shadow:inset 0 0 0 1px #e9d5c899}
+/* UNBOUND: reserved, unavailable, no price and no action */
+.tier.unb{position:relative;overflow:hidden;border:1px solid transparent;border-radius:26px;box-shadow:var(--shadow);
+  background:radial-gradient(130% 62% at 50% 0,#1d161b 0,#0a090c 64%) padding-box,linear-gradient(170deg,#c99ba855,#ffffff10 40%,#c99ba822) border-box}
+.tier.unb .t-name{letter-spacing:.22em;color:var(--rose)}
+.t-inf{width:26px;height:26px;background:linear-gradient(135deg,#fff,var(--rose2));-webkit-mask:url(/assets/infinity.svg) center/contain no-repeat;mask:url(/assets/infinity.svg) center/contain no-repeat}
+.t-status{margin:24px 0 0;padding:14px 0;text-align:center;border-radius:14px;box-shadow:inset 0 0 0 1px #c99ba855;background:#c99ba810;font:800 1.1rem var(--display);letter-spacing:.2em;color:var(--rose)}
+.t-note{margin:16px 0 0;color:var(--soft);font-size:.95rem;line-height:1.5}
+.t-list.inf li{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;color:var(--soft)}
+.t-list.inf li:before{content:"";flex:0 0 16px;height:16px;background:var(--rose2);-webkit-mask:url(/assets/infinity.svg) center/contain no-repeat;mask:url(/assets/infinity.svg) center/contain no-repeat}
+.t-fine{margin:auto 0 0;padding-top:18px;color:var(--faint);font-size:.76rem;line-height:1.5}
+.t-foot{margin:26px 0 0;color:var(--faint);font-size:.88rem}
+
+/* beta pricing notice: sits above the LOW, MID and HIGH cards; UNBOUND's status is separate */
+.beta{margin:30px 0 0;padding:16px 20px 17px;border-radius:18px;background:linear-gradient(180deg,#c99ba812,#c99ba808);box-shadow:inset 0 0 0 1px #c99ba833;border-left:3px solid var(--rose2)}
+.beta p{margin:0}
+.beta-t{font:800 .78rem var(--display);letter-spacing:.14em;color:var(--rose)}
+.beta-b{margin-top:7px!important;color:var(--soft);font-size:.93rem;line-height:1.55;max-width:62em}
+.beta + .tiers{margin-top:16px}
+@media(max-width:680px){.beta{margin-top:22px;padding:14px 16px 15px;border-radius:16px}.beta-t{font-size:.72rem;letter-spacing:.1em}.beta-b{font-size:.9rem}}
+
+/* pricing heading: the g descender was cut off by the tight line height */
+.pricing .cmd-hero h1{padding-bottom:.16em;margin-bottom:-.16em}
+/* footer brand stays visible on phones (the nav brand rule above only applies to the nav) */
+@media(max-width:680px){.fbrand .brand{display:flex}}
