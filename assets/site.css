@@ -818,10 +818,7 @@ body:after{mix-blend-mode:normal;opacity:.03}
 .beta p{margin:0}
 .beta-t{font:800 .72rem var(--display);letter-spacing:.14em;color:var(--rose)}
 .beta-b{margin-top:7px!important;color:var(--soft);font-size:.92rem;line-height:1.55}
-@media(min-width:1000px){
-  .beta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 36px;align-items:baseline}
-  .beta-b{margin-top:0!important}
-}
+.beta-b{max-width:62em}
 .sheet{margin-top:14px;display:grid;grid-template-columns:minmax(150px,.82fr) repeat(3,minmax(0,1fr));border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 1px var(--line2),0 30px 60px -44px #000}
 .c-rows,.col{position:relative;min-width:0}
 .col{border-left:1px solid var(--line)}
@@ -875,9 +872,12 @@ body:after{mix-blend-mode:normal;opacity:.03}
   .unb{grid-template-columns:1fr}
   .u-main{border-right:0;border-bottom:1px solid var(--line);padding:22px 20px 22px}
   .u-side{padding:6px 20px 20px}
-  .beta{padding:14px 16px 15px}
-  .beta-t{font-size:.7rem;letter-spacing:.1em}
-  .beta-b{font-size:.9rem}
+  /* phones: no box, a hairline rule with a short rose segment, then the title and the text */
+  .beta{position:relative;padding:18px 0 17px;border-radius:0;background:none;box-shadow:none;border-top:1px solid var(--line2);border-bottom:1px solid var(--line)}
+  .beta:before{content:"";position:absolute;left:0;top:-1px;width:34px;height:2px;background:var(--rose2)}
+  .beta-t{font-size:.68rem;letter-spacing:.12em}
+  .beta-b{margin-top:8px!important;font-size:.9rem;line-height:1.6}
+  .sheet{margin-top:20px}
 }
 /* footer brand stays visible on phones (the nav brand rule above only applies to the nav) */
 @media(max-width:680px){.fbrand .brand{display:flex}}
