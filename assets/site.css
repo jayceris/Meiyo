@@ -814,10 +814,14 @@ body:after{mix-blend-mode:normal;opacity:.03}
 /* ---------- pricing: one spec sheet for LOW, MID and HIGH, UNBOUND set apart below ---------- */
 .pricing{padding:18px 0 96px}
 .pr-hero h1{padding-bottom:.16em;margin-bottom:-.16em}
-.beta{margin:0;padding:15px 20px 16px;border-radius:12px;background:#c99ba80b;box-shadow:inset 0 0 0 1px #c99ba826;border-left:2px solid var(--rose2)}
+.beta{margin:0;padding:16px 22px;border-radius:12px;box-shadow:inset 0 0 0 1px #c99ba833;background:#ffffff05}
 .beta p{margin:0}
-.beta-t{font:800 .74rem var(--display);letter-spacing:.14em;color:var(--rose)}
-.beta-b{margin-top:6px!important;color:var(--soft);font-size:.92rem;line-height:1.55;max-width:60em}
+.beta-t{font:800 .72rem var(--display);letter-spacing:.14em;color:var(--rose)}
+.beta-b{margin-top:7px!important;color:var(--soft);font-size:.92rem;line-height:1.55}
+@media(min-width:1000px){
+  .beta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 36px;align-items:baseline}
+  .beta-b{margin-top:0!important}
+}
 .sheet{margin-top:14px;display:grid;grid-template-columns:minmax(150px,.82fr) repeat(3,minmax(0,1fr));border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 1px var(--line2),0 30px 60px -44px #000}
 .c-rows,.col{position:relative;min-width:0}
 .col{border-left:1px solid var(--line)}
