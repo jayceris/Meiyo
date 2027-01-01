@@ -54,7 +54,6 @@
     }else settle();
     navTo=path=>{
       $$("a",links).forEach(a=>{const h=a.getAttribute("href");if(h===path)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-      const bd=$(".nav .brand");if(bd){if(path==="/")bd.setAttribute("aria-current","page");else bd.removeAttribute("aria-current")}
       cur=$("a[aria-current=page]",links);hold=false;place(cur);
     };
     try{sessionStorage.setItem("meiyo-pill",JSON.stringify(cur?{x:cur.offsetLeft,w:cur.offsetWidth}:null))}catch(e){}
